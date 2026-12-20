@@ -1,0 +1,8 @@
+{
+  "name": "cafe-portal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "بورتال كافيه: حجز حفلات، فواتير، صلاحيات، عملاء (Node + SQLite بدون مكتبات)",
+  "scripts": { "start": "node --no-warnings server.js" },
+  "engines": { "node": ">=22.13" }
+}

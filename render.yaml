@@ -1,0 +1,16 @@
+# اختياري: Render > New > Blueprint (الـ Disk محتاج خطة مدفوعة عشان البيانات تفضل موجودة)
+services:
+  - type: web
+    name: cafe-portal
+    runtime: node
+    plan: starter
+    startCommand: node --no-warnings server.js
+    envVars:
+      - key: DATA_DIR
+        value: /var/data
+      - key: ADMIN_PASSWORD
+        sync: false
+    disk:
+      name: cafe-data
+      mountPath: /var/data
+      sizeGB: 1

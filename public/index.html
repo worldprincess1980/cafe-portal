@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>بورتال الكافيه – نسخة تجريبية</title>
+<meta name="claude:search" content="نسخة تجريبية لبورتال كافيه بالعربية: صفحة تعريف، منيو، حجز حفلات، طلب من المنيو بكود الحجز، ولوحة تحكم للموظفين لتأكيد الحجز وتسجيل الحضور وربط ترابيزة وحساب الفاتورة.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#faf6f0;--card:#fff;--tx:#2b2118;--mu:#7a6a5a;--ac:#8b4a1f;--ac2:#f1e3d3;--bd:#e3d6c6;--ok:#2e7d32;--wa:#b26a00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1c1713;--card:#272019;--tx:#f3e9dd;--mu:#b5a493;--ac:#e0a068;--ac2:#3a2e22;--bd:#43372a;--ok:#7bc47f;--wa:#e8b25c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1c1713;--card:#272019;--tx:#f3e9dd;--mu:#b5a493;--ac:#e0a068;--ac2:#3a2e22;--bd:#43372a;--ok:#7bc47f;--wa:#e8b25c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:var(--card);border-bottom:1px solid var(--bd)}
+nav button{flex:none;border:0;background:none;color:var(--mu);padding:8px 14px;border-radius:20px;font:inherit;cursor:pointer}
+nav button.on{background:var(--ac2);color:var(--ac);font-weight:700}
+main{max-width:720px;margin:0 auto;padding:14px}
+h1{font-size:1.5rem;margin:.2em 0}h2{font-size:1.15rem;margin:.2em 0 .6em}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.mu{color:var(--mu);font-size:.9rem}
+input,select,textarea{width:100%;box-sizing:border-box;padding:10px;margin:4px 0 10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit}
+button.b{background:var(--ac);color:var(--bg);border:0;border-radius:10px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer}
+button.s{background:var(--ac2);color:var(--ac);border:0;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.tag{display:inline-block;padding:2px 10px;border-radius:12px;font-size:.8rem;background:var(--ac2);color:var(--ac)}
+.tag.ok{color:var(--ok)}
+.code{font-family:monospace;font-size:1.4rem;letter-spacing:3px;direction:ltr;text-align:center;margin:6px 0}
+.qr{display:flex;justify-content:center;padding:8px;background:#fff;border-radius:10px;width:max-content;margin:8px auto}
+.err{color:#c0392b;font-size:.9rem}
+a.wa{display:inline-block;background:var(--wa);color:var(--bg);padding:8px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+table{width:100%;border-collapse:collapse}td{padding:4px 0}
+.note{border:1px dashed var(--ac);border-radius:12px;padding:10px;font-size:.85rem;color:var(--mu);margin-bottom:12px}
+.dt{font-size:.8rem}.dt td,.dt th{padding:4px 3px;border-bottom:1px solid var(--bd)}.dt th{text-align:right}
+@keyframes pl{50%{background:#e74c3c}}#nt{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:40;background:#c0392b;color:#fff;padding:6px 12px;max-height:40vh;overflow:auto;animation:pl 1s infinite;box-shadow:0 4px 12px rgba(0,0,0,.35)}.ntr{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 0}.ntr button{background:#fff;color:#c0392b}
+@keyframes fi{from{opacity:0}to{opacity:1}}#ad{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.25);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;animation:fi .4s}#ad img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82;cursor:pointer}#adx{z-index:3;position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#000;font-size:18px;cursor:pointer}.adt{position:relative;z-index:2;color:#fff;margin-bottom:calc(28px + env(safe-area-inset-bottom,0px));cursor:pointer;font-weight:700;background:rgba(0,0,0,.55);padding:10px 18px;border-radius:24px}details summary{cursor:pointer}.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:8px}.gi img,.gi video{width:100%;border-radius:10px;display:block}
+@media print{nav,.noprint{display:none!important}body{background:#fff;color:#000}.card{border:0}}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+<main id="app"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>window.__BOOT=(function(){try{var x=new XMLHttpRequest(),m=localStorage.getItem('cafe_my')||'';x.open('GET','/api/state?my='+encodeURIComponent(m),false);x.send();if(x.status!==200)return null;return JSON.parse(x.responseText)}catch(e){return null}})()</script>
+<script>
+const PASS='1234';
+const DEF=[['قهوة','إسبريسو',45],['قهوة','كابتشينو',60],['قهوة','لاتيه',65],['مشروبات','شاي',25],['مشروبات','عصير ليمون بالنعناع',50],['مشروبات','ميلك شيك',75],['أكل','ساندويتش حلومي',90],['أكل','بيتزا مارجريتا',130],['أكل','بطاطس مقلية',55],['حلويات','تشيز كيك',85],['حلويات','براوني',70]];
+const K='cafe_v1';let S=(window.__BOOT&&window.__BOOT.state)||null;
+if(!S)S={events:[{id:1,title:'ليلة طرب وسهر',date:'الخميس القادم، 9 مساءً',note:'عشاء خفيف ومشروبات'}],bookings:[]};
+if(!S.cfg)S.cfg={name:'اسم الكافيه',about:'مكان هادي للقهوة والأكل الحلو، وبنعمل حفلات وليالي مميزة.',hours:'',address:'',mapUrl:'',phone:'',whatsapp:'',facebook:'',instagram:'',tiktok:''};
+if(!S.menu)S.menu=DEF;
+let MENU=S.menu,cm='',mo=false;
+let SNAP=null;const save=()=>queueSync();
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let view='home',admin=false,msg='',ticket=null,look=null,filt='all';
+const T=[['home','الرئيسية'],['gallery','المعرض'],['book','حجز حفلة'],['order','طلباتي'],['admin','التحكم']];
+const $=id=>document.getElementById(id);
+const B=id=>S.bookings.find(b=>b.id===id);
+const tot=b=>b.items.reduce((s,i)=>s+i.p*i.q,0);
+const money=n=>n.toLocaleString('ar-EG')+' ج.م';
+function go(v){view=v;msg='';render();scrollTo(0,0)}
+function render(){
+ $('nav').innerHTML=T.map(t=>`<button class="${view===t[0]?'on':''}" onclick="go('${t[0]}')">${t[1]}</button>`).join('');
+ $('app').innerHTML=({home:vHome,menu:vMenu,gallery:vGallery,book:vBook,order:vOrder2,admin:vAdmin})[view]();
+ document.querySelectorAll('[data-qr]').forEach(d=>{if(window.QRCode&&!d.firstChild)new QRCode(d,{text:d.dataset.qr,width:140,height:140})});
+}
+function vHome(){return `<div class="note">نسخة تجريبية: البيانات بتتخزن على الجهاز ده بس، وباسورد التحكم التجريبي 1234.</div>
+${placeCard()}
+<h2>الحفلات القادمة</h2>`+(S.events.length?S.events.map(v=>`<div class='card'>${v.img?`<img src='${e(v.img)}' style='width:100%;border-radius:10px;margin-bottom:8px'>`:''}<div class='row'><div><b>${e(v.title)}</b><div class='mu'>${e(v.date)}</div>${+v.minc?`<div class='mu'>الحد الأدنى للفرد: ${money(+v.minc)}</div>`:''}</div><button class='b' onclick='bookEv(${v.id})'>احجز</button></div></div>`).join(''):'<p class="mu">لا توجد حفلات معلنة حاليًا.</p>')}
+function vMenu(){return menuAcc()}
+function _oldMenu(){const cats=[...new Set(MENU.map(m=>m[0]))];return cats.map(c=>`<div class="card"><h2>${c}</h2><table>${MENU.filter(m=>m[0]===c).map(m=>`<tr><td>${m[1]}</td><td style="text-align:left">${money(m[2])}</td></tr>`).join('')}</table></div>`).join('')}
+function vBook(){
+ if(ticket){const b=B(ticket);return `<div class="card"><h2>تم استلام طلب الحجز ✅</h2><span class="tag">حجز مؤقت – في انتظار تأكيد الموظف</span><p>احتفظ بالكود ده، هتحتاجه عند الحضور وعشان تطلب من المينيو:</p><div class="code">${b.code}</div><div class="qr"><div data-qr="${b.code}"></div></div><p class="mu">${e(b.name)} · ${b.guests} أفراد · ${e(b.evTitle)}</p><button class="s" onclick="ticket=null;render()">حجز جديد</button></div>`}
+ return `<div class="card"><h2>حجز حفلة</h2><label>الحفلة</label><select id="bev">${S.events.map(v=>`<option value='${v.id}' ${selEv==v.id?'selected':''}>${e(v.title)} – ${e(v.date)}${+v.minc?' – حد أدنى '+(+v.minc)+' للفرد':''}</option>`).join('')}</select>
+<label>الاسم (ثنائي على الأقل)</label><input id="bn" placeholder="مثال: أحمد محمد"><label>رقم الواتساب</label><input id="bp" type="tel" inputmode="numeric" placeholder="01xxxxxxxxx"><label>عدد الأفراد</label><input id="bg" type="number" min="1" value="2"><div class="err">${msg}</div><button class="b" onclick="book()">تأكيد طلب الحجز</button></div>`}
+function book(){
+ const n=$('bn').value.trim().replace(/\s+/g,' '),p=$('bp').value.replace(/\s/g,''),g=+$('bg').value,ev=S.events.find(v=>v.id==$('bev').value);
+ if(!ev)return;
+ if(n.split(' ').length<2){msg='اكتب الاسم ثنائي على الأقل';return render()}
+ if(!/^01\d{9}$/.test(p)){msg='رقم الموبايل لازم يكون 11 رقم ويبدأ بـ 01';return render()}
+ if(!(g>=1)){msg='اكتب عدد الأفراد';return render()}
+ const id=Date.now();let code;do{code=Math.random().toString(36).slice(2,8).toUpperCase()}while(S.bookings.some(b=>b.code===code));
+ S.bookings.push({id,code,name:n,phone:p,guests:g,evTitle:ev.title,evDate:ev.date,evMinc:+ev.minc||0,status:'pending',paid:0,table:'',items:[]});
+ save();ticket=id;msg='';render();
+}
+const ST={pending:'مؤقت',confirmed:'مؤكد',arrived:'حضر',closed:'مقفول',cancelled:'ملغي'};
+function vOrder(){
+ let h=`<div class="card"><h2>طلباتي</h2><p class="mu">اكتب كود الحجز عشان تطلب من المينيو وتتضاف على حسابك.</p><input id="oc" class="code" placeholder="CODE" value="${look?e(look):''}" style="text-transform:uppercase"><button class="b" onclick="look=$('oc').value.trim().toUpperCase();msg='';render()">فتح الحساب</button><div class="err">${msg}</div></div>`;
+ if(!look)return h;
+ const b=S.bookings.find(x=>x.code===look);
+ if(!b)return h+'<p class="err">الكود غير صحيح</p>';
+ h+=`<div class="card"><div class="row"><b>${e(b.name)}</b><span class="tag ${b.status==='pending'?'':'ok'}">${ST[b.status]}</span></div><div class="qr"><div data-qr="${b.code}"></div></div>`;
+ if(b.status==='pending')return h+'<p>الحجز لسه مؤقت، هيتأكد من الموظف وبعدها تقدر تطلب.</p></div>';
+ h+=`</div>`;
+ if(b.status==='closed')return h+invoice(b);
+ h+=`<div class="card"><h2>المينيو</h2>${MENU.map((m,i)=>`<div class="row" style="padding:6px 0"><span>${m[1]} <span class="mu">${money(m[2])}</span></span><button class="s" onclick="reqItem(${b.id},${i})">+ اطلب</button></div>`).join('')}</div>`;
+ return h+reqList(b)+acct(b);
+}
+function _acctOld(b){const t=tot(b);return `<div class="card"><h2>حسابك الحالي</h2>${b.items.length?`<table>${b.items.map(i=>`<tr><td>${e(i.n)} × ${i.q}</td><td style="text-align:left">${money(i.p*i.q)}</td></tr>`).join('')}</table>`:'<p class="mu">لا توجد طلبات بعد</p>'}<hr><table><tr><td>إجمالي الطلبات</td><td style="text-align:left">${money(t)}</td></tr><tr><td>مقدم الحجز المدفوع</td><td style="text-align:left">− ${money(b.paid)}</td></tr><tr><td><b>${t>=b.paid?'المتبقي':'رصيد لك'}</b></td><td style="text-align:left"><b>${money(Math.abs(t-b.paid))}</b></td></tr></table></div>`}
+function addItem(id,i,q){const b=B(id),m=MENU[i],x=b.items.find(y=>y.n===m[1]);x?x.q+=q:b.items.push({n:m[1],p:m[2],q});save();render()}
+function _invOld(b){const t=tot(b);return `<div class="card"><h2>فاتورة – ${e(b.name)}</h2><p class="mu">حجز ${b.code}${b.table?' · ترابيزة '+e(b.table):''}</p><table>${b.items.map(i=>`<tr><td>${e(i.n)} × ${i.q}</td><td style="text-align:left">${money(i.p*i.q)}</td></tr>`).join('')}</table><hr><table><tr><td>الإجمالي</td><td style="text-align:left">${money(t)}</td></tr><tr><td>مقدم الحجز</td><td style="text-align:left">− ${money(b.paid)}</td></tr><tr><td><b>${t>=b.paid?'المطلوب دفعه':'رصيد للعميل'}</b></td><td style="text-align:left"><b>${money(Math.abs(t-b.paid))}</b></td></tr></table></div>`}
+function vAdmin(){
+ if(!admin)return `<div class="card"><h2>دخول الموظفين</h2><input id="ap" type="password" placeholder="الباسورد"><div class="err">${msg}</div><button class="b" onclick="if($('ap').value===PASS){admin=true;msg=''}else msg='باسورد غلط';render()">دخول</button></div>`;
+ const list=S.bookings.filter(b=>filt==='all'||b.status===filt).slice().reverse();
+ return `<div class="card noprint"><div class="row"><h2>تسجيل الحضور بالكود</h2><button class="s" onclick="admin=false;render()">خروج</button></div><p class="mu">امسح الـ QR بكاميرا الموبايل أو اكتب الكود (ماسح الكاميرا داخل الصفحة بيتضاف في النسخة الحقيقية).</p><div class="row"><input id="sc" placeholder="CODE" style="text-transform:uppercase;margin:0"><button class="b" onclick="scan()">تأكيد</button></div><div class="err">${msg}</div></div>
+${setCard()}${menuCard()}${galCard()}${evCard()}
+<div class="noprint"><select onchange="filt=this.value;render()">${[['all','كل الحجوزات'],['pending','مؤقت'],['confirmed','مؤكد'],['arrived','حضر'],['closed','مقفول']].map(f=>`<option value="${f[0]}" ${filt===f[0]?'selected':''}>${f[1]}</option>`).join('')}</select></div>`+(list.map(card).join('')||'<p class="mu">لا توجد حجوزات</p>')}
+function addEv(){const t=$('et').value.trim();if(!t)return;S.events.push({id:Date.now(),title:t,date:$('ed').value.trim(),note:'',minc:+$('em').value||0,img:evImg});evImg=null;save();render()}
+function scan(){const c=$('sc').value.trim().toUpperCase(),b=S.bookings.find(x=>x.code===c);if(!b)msg='كود غير موجود';else if(b.status==='pending')msg='الحجز لسه مؤقت، أكده الأول';else if(b.status==='closed')msg='الحجز ده مقفول';else{b.status='arrived';save();msg='✅ تم تسجيل حضور '+b.name}render()}
+function card(b){
+ let h=`<div class="card"><div class="row"><b>${e(b.name)}</b><span class="tag ${b.status==='pending'?'':'ok'}">${ST[b.status]}</span></div><div class="mu">${e(b.phone)} · ${b.guests} أفراد · ${e(b.evTitle)} · كود ${b.code}</div><div class='mu'>الحد الأدنى للفرد: <input type='number' min='0' value='${minOf(b)}' style='width:90px;display:inline-block;margin:0' onchange='B(${b.id}).evMinc=+this.value||0;save();render()'></div>`;
+ if(b.status==='pending')h+=`<label>المبلغ المدفوع (مقدم)</label><input id="pd${b.id}" type="number" min="0" value="0"><button class="b" onclick="conf(${b.id})">تأكيد الحجز</button>`;
+ else{
+  h+=`<div class="mu">مقدم مدفوع: ${money(b.paid)}</div>`;
+  if(b.status==='confirmed'){const m=`أهلًا ${b.name} 🌟 تم تأكيد حجزك في ${S.cfg.name} – ${b.evTitle} (${b.evDate}) لعدد ${b.guests} أفراد. كود الحجز: ${b.code}. احتفظ بالكود وقدّمه عند الدخول. في انتظارك!`;h+=`<p><a class="wa" target="_blank" rel="noopener" href="https://wa.me/20${b.phone.slice(1)}?text=${encodeURIComponent(m)}">إرسال التأكيد على واتساب</a></p><button class="s" onclick="B(${b.id}).status='arrived';save();render()">تسجيل حضور يدوي</button>`}
+  if(b.status==='arrived'){
+   h+=`<label>رقم الترابيزة</label><input value="${e(b.table)}" onchange="B(${b.id}).table=this.value;save()">
+<div class="row"><select id="it${b.id}" style="margin:0">${MENU.map((m,i)=>`<option value="${i}">${m[1]} – ${m[2]}</option>`).join('')}</select><button class="s" onclick="addItem(${b.id},+$('it${b.id}').value,1)">+ أضف</button></div>`+acct(b)+`<button class="b" onclick="B(${b.id}).status='closed';save();render()">إنهاء وحساب الفاتورة</button>`}
+  if(b.status==='closed')h+=invoice(b)+`<p class="mu noprint">للطباعة: استخدم Export → PDF من قائمة الـ Artifact.</p>`;
+ }
+ return h+'</div>'}
+function conf(id){const b=B(id);b.paid=Math.max(0,+$('pd'+id).value||0);b.status='confirmed';save();render()}
+const lnk=u=>/^https:\/\//.test(u||'')?u:'';
+function placeCard(){const c=S.cfg,bt='background:var(--ac2);color:var(--ac);padding:8px 12px;border-radius:10px;text-decoration:none';
+ const soc=[['facebook','فيسبوك'],['instagram','إنستجرام'],['tiktok','تيك توك']].filter(s=>lnk(c[s[0]])).map(s=>`<a style="${bt}" target="_blank" rel="noopener" href="${e(lnk(c[s[0]]))}">${s[1]}</a>`).join('');
+ const map=lnk(c.mapUrl)||(c.address?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.address):'');
+ const wa=(c.whatsapp||'').replace(/\D/g,'');
+ return `<div class="card"><h1>${c.logo?`<img src='${e(c.logo)}' style='height:56px;width:56px;border-radius:14px;object-fit:cover;vertical-align:middle;margin-left:8px'>`:'☕ '}${e(c.name)}</h1><p style="white-space:pre-line">${e(c.about)}</p>${c.hours?`<p class="mu">🕘 ${e(c.hours)}</p>`:''}</div>`+newsBlock()+menuAcc()+(c.address||c.phone||map||wa||soc?`<div class="card"><h2>تواصل معنا</h2>${c.address?`<p>📍 ${e(c.address)}</p>`:''}${c.phone?`<p>📞 <a href="tel:${e(c.phone.replace(/\s/g,''))}">${e(c.phone)}</a></p>`:''}<div style="display:flex;gap:8px;flex-wrap:wrap">${map?`<a class="wa" target="_blank" rel="noopener" href="${e(map)}">الموقع على خرائط جوجل</a>`:''}${wa?`<a class="wa" target="_blank" rel="noopener" href="https://wa.me/${wa}">واتساب</a>`:''}${soc}</div></div>`:'')}
+function setCard(){const c=S.cfg,f=(k,l,t)=>`<label>${l}</label><input id="c_${k}" value="${e(c[k]||'')}" ${t||''}>`;
+ return `<details class="card noprint" ${cm?'open':''}><summary><b>بيانات المكان والتواصل</b></summary>${f('name','اسم الكافيه')}<label>نبذة عن المكان</label><textarea id="c_about" rows="4">${e(c.about||'')}</textarea>${f('hours','مواعيد الشغل')}<label>كلمة عن المكان / أخبار (تظهر جنب الصورة)</label><textarea id='c_news' rows='3'>${e(c.news||'')}</textarea><label>لوجو الكافيه</label><input type='file' accept='image/*' onchange='logoPick(this)'><img id='lgp' src='${e(c.logo||'')}' style='max-width:90px;border-radius:10px;${c.logo?'':'display:none'}'>${c.logo?`<button class='s' onclick='rmLogo()'>حذف اللوجو</button>`:''}<label>صورة المكان</label><input type='file' accept='image/*' onchange='aboutPick(this)'><img id='aip' src='${e(c.aboutImg||'')}' style='max-width:120px;border-radius:8px;${c.aboutImg?'':'display:none'}'>${f('address','العنوان')}${f('mapUrl','رابط الموقع على خرائط جوجل (اختياري، يبدأ بـ https://)','dir="ltr"')}${f('phone','التليفون')}${f('whatsapp','واتساب بالكود الدولي (مثال 201001234567)','dir="ltr"')}${f('facebook','رابط فيسبوك','dir="ltr"')}${f('instagram','رابط إنستجرام','dir="ltr"')}${f('tiktok','رابط تيك توك','dir="ltr"')}<label style='display:flex;gap:8px;align-items:center;margin:8px 0'><input type='checkbox' ${c.svc?'checked':''} onchange='svcToggle(this)' style='width:auto;margin:0'>إضافة ضريبة خدمة 12% على الحساب</label><button class="b" onclick="saveCfg()">حفظ</button> <span class="mu">${cm}</span></details>`}
+function saveCfg(){['name','hours','address','mapUrl','phone','whatsapp','facebook','instagram','tiktok'].forEach(k=>S.cfg[k]=$('c_'+k).value.trim());S.cfg.about=$('c_about').value.trim();S.cfg.news=$('c_news').value.trim();save();cm='✅ تم الحفظ';render()}
+function menuCard(){return `<details class="card noprint" ${mo?'open':''}><summary><b>إدارة المينيو</b></summary>${MENU.map((m,i)=>`<div class="row" style="padding:4px 0"><span style="flex:1">${e(m[1])} <span class="mu">(${e(m[0])})</span></span><input type="number" min="0" value="${m[2]}" style="width:80px;margin:0" onchange="MENU[${i}][2]=+this.value||0;save()"><button class="s" onclick="delMenu(${i})">حذف</button></div>`).join('')}<hr><input id="mc" placeholder="القسم (مثال: قهوة)"><input id="mn" placeholder="اسم الصنف"><input id="mp" type="number" min="0" placeholder="السعر"><button class="b" onclick="addMenu()">إضافة صنف</button></details>`}
+function addMenu(){const c=$('mc').value.trim(),n=$('mn').value.trim(),p=+$('mp').value;if(!c||!n||$('mp').value==='')return;MENU.push([c,n,p]);mo=true;save();render()}
+function delMenu(i){MENU.splice(i,1);mo=true;save();render()}
+let selEv=null,evImg=null,og=false,adQ=S.events.filter(v=>v.img).map(v=>v.id),adT=null;
+if(!S.gallery)S.gallery=[];
+function toast(t){let d=$('toast');if(!d){d=document.createElement('div');d.id='toast';d.style.cssText='position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--ac);color:var(--bg);padding:8px 16px;border-radius:20px;z-index:60';document.body.appendChild(d)}d.textContent=t;d.style.display='block';clearTimeout(d._t);d._t=setTimeout(()=>{d.style.display='none'},2500)}
+const durl=b=>new Promise(ok=>{const r=new FileReader();r.onload=()=>ok(r.result);r.readAsDataURL(b)});
+function shrink(f,mx=1000){return new Promise(async(ok,no)=>{const im=new Image();im.onload=()=>{const k=Math.min(1,mx/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);c.toBlob(b=>b?ok(b):no(),'image/jpeg',.75)};im.onerror=no;im.src=await durl(f)})}
+async function up(f){let b=f;const img=f.type.startsWith('image/');if(img){try{b=await shrink(f)}catch(x){return null}}
+ try{const A=await claude.use('assets');if(A){const r=await A.upload(b);if(r&&r.url)return r.url}}catch(x){}
+ return img?await durl(b):null}
+async function pickImg(inp,cb){const f=inp.files[0];if(!f)return;toast('جاري الرفع...');const u=await up(f);inp.value='';if(u){cb(u);toast('تم الرفع ✅')}else toast('تعذر الرفع (الفيديو محتاج صلاحية المحرر)')}
+function aboutPick(i){pickImg(i,u=>{S.cfg.aboutImg=u;save();const p=$('aip');p.src=u;p.style.display='block'})}
+function evPick(i){pickImg(i,u=>{evImg=u;const p=$('evp');p.src=u;p.style.display='block'})}
+function bookEv(id){selEv=id;go('book')}
+function delEv(id){S.events=S.events.filter(x=>x.id!==id);save();render()}
+function delGal(i){S.gallery.splice(i,1);og=true;save();render()}
+async function addGal(inp){for(const f of inp.files){toast('جاري رفع '+f.name);const u=await up(f);if(u)S.gallery.push({url:u,type:f.type.startsWith('video/')?'video':'image'});else toast('تعذر رفع '+f.name)}inp.value='';og=true;save();render()}
+function galCard(){return `<details class='card noprint' ${og?'open':''}><summary><b>معرض الصور والفيديو</b></summary><label>أضف صور أو فيديوهات</label><input type='file' multiple accept='image/*,video/*' onchange='addGal(this)'><div class='gal'>${S.gallery.map((g,i)=>`<div class='gi'>${g.type==='video'?`<video src='${e(g.url)}' muted preload='metadata'></video>`:`<img src='${e(g.url)}'>`}<button class='s' onclick='delGal(${i})'>حذف</button></div>`).join('')}</div></details>`}
+function vGallery(){return S.gallery.length?`<div class='gal'>${S.gallery.map(g=>g.type==='video'?`<div class='gi'><video src='${e(g.url)}' controls preload='metadata' playsinline></video></div>`:`<div class='gi'><img src='${e(g.url)}' loading='lazy'></div>`).join('')}</div>`:`<div class='card'><p class='mu'>المعرض فاضي حاليًا.</p></div>`}
+function evCard(){return `<div class='card noprint'><h2>إضافة حفلة</h2><input id='et' placeholder='اسم الحفلة'><input id='ed' placeholder='الموعد'><label>الحد الأدنى للحساب للفرد – minimum charge (ج.م)</label><input id='em' type='number' min='0' value='0'><label>صورة الحفلة (تظهر كإعلان في أول الصفحة)</label><input type='file' accept='image/*' onchange='evPick(this)'><img id='evp' style='display:none;max-width:140px;border-radius:8px;margin-bottom:8px'><button class='b' onclick='addEv()'>نشر الحفلة</button><hr>${S.events.map(v=>`<div class='row' style='padding:4px 0'><span>${e(v.title)} <span class='mu'>${+v.minc?'· حد أدنى '+(+v.minc):''}</span></span><button class='s' onclick='delEv(${v.id})'>حذف</button></div>`).join('')}</div>`}
+function menuAcc(){const cats=[...new Set(MENU.map(m=>m[0]))];return `<h2>المينيو</h2>`+cats.map((c,k)=>`<details class='card' ${k===0?'open':''}><summary><b>${e(c)}</b></summary><table>${MENU.filter(m=>m[0]===c).map(m=>`<tr><td>${e(m[1])}</td><td style='text-align:left'>${money(m[2])}</td></tr>`).join('')}</table></details>`).join('')}
+function newsBlock(){const c=S.cfg;return c.aboutImg||c.news?`<div class='card' style='display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap'>${c.aboutImg?`<img src='${e(c.aboutImg)}' style='width:44%;min-width:140px;border-radius:10px'>`:''}<div style='flex:1;min-width:140px;white-space:pre-line'>${e(c.news||'')}</div></div>`:''}
+function adNext(){clearTimeout(adT);let o=$('ad');if(!adQ.length){if(o)o.remove();return}
+ const v=S.events.find(x=>x.id===adQ.shift());if(!v)return adNext();
+ if(!o){o=document.createElement('div');o.id='ad';document.body.appendChild(o)}
+ o.innerHTML=`<button id='adx' aria-label='إغلاق'>✕</button><img src='${e(v.img)}' alt=''><div class='adt'>${e(v.title)} – اضغط للحجز</div>`;
+ o.querySelector('img').onclick=o.querySelector('.adt').onclick=()=>{adQ=[];adNext();bookEv(v.id)};
+ $('adx').onclick=()=>{adQ=[];adNext()};
+ adT=setTimeout(adNext,5000)}
+let actx=null,ntI=null;
+document.addEventListener('click',()=>{try{if(!actx)actx=new(window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume()}catch(x){}});
+function reqItem(id,i){const b=B(id),m=MENU[i];if(!b||!(cust===b.code||(()=>{try{return+localStorage.getItem('cafe_my')===b.id}catch(x){return false}})())||b.status!=='arrived'||!b.table)return;b.req=b.req||[];const x=b.req.find(y=>y.n===m[1]);x?x.q++:b.req.push({n:m[1],p:m[2],q:1});save();toast('تم إرسال الطلب للموظف');render()}
+function reqList(b){return b.req&&b.req.length?`<div class='card'><h2>⏳ في انتظار قبول الموظف</h2><table>${b.req.map(r=>`<tr><td>${e(r.n)} × ${r.q}</td></tr>`).join('')}</table></div>`:''}
+function beep(){try{if(!actx)return;if(actx.state==='suspended')actx.resume();[0,.3].forEach(t=>{const o=actx.createOscillator(),g=actx.createGain();o.frequency.value=880;g.gain.value=.25;o.connect(g);g.connect(actx.destination);o.start(actx.currentTime+t);o.stop(actx.currentTime+t+.2)});if(navigator.vibrate)navigator.vibrate(200)}catch(x){}}
+function nt(){const L=S.bookings.filter(b=>b.req&&b.req.length);let d=$('nt');
+ if(!admin||!L.length){if(d)d.remove();clearInterval(ntI);ntI=null;return}
+ if(!d){d=document.createElement('div');d.id='nt';document.body.appendChild(d)}
+ d.innerHTML=L.map(b=>`<div class='ntr'><div>🔔 <b>${e(b.name)}</b>${b.table?' · ترابيزة '+e(b.table):''}: ${b.req.map(r=>e(r.n)+' × '+r.q).join('، ')}</div><button class='b' onclick='accReq(${b.id})'>قبول</button></div>`).join('');
+ if(!ntI){beep();ntI=setInterval(beep,2000)}}
+function accReq(id){const b=B(id);b.req.forEach(r=>{const x=b.items.find(y=>y.n===r.n&&!y.locked);x?x.q+=r.q:b.items.push({n:r.n,p:r.p,q:r.q})});b.req=[];save();render()}
+addEventListener('storage',ev=>{if(ev.key!==K||!ev.newValue)return;try{const n=JSON.parse(ev.newValue);S=n;MENU=S.menu;if(!S.gallery)S.gallery=[];nt();if(view==='order')render()}catch(x){}});
+let cust=null;
+S.bookings.forEach(b=>{b.items=(b.items||[]).filter(i=>!i.locked)});
+function login(){const c=$('oc').value.trim().toUpperCase(),p=$('op').value.replace(/\s/g,''),b=S.bookings.find(x=>x.code===c);if(!b||b.phone!==p){msg='الكود أو رقم الموبايل غير صحيح';return render()}cust=c;msg='';render()}
+function vOrder2(){const b=cust&&S.bookings.find(x=>x.code===cust);
+ if(!b)return `<div class='card'><h2>تسجيل الدخول</h2><p class='mu'>سجّل دخولك بكود الحجز ورقم الموبايل اللي حجزت بيه عشان تطلب وتشوف حسابك.</p><label>كود الحجز</label><input id='oc' class='code' placeholder='CODE' style='text-transform:uppercase'><label>رقم الموبايل</label><input id='op' type='tel' inputmode='numeric' placeholder='01xxxxxxxxx'><div class='err'>${msg}</div><button class='b' onclick='login()'>دخول</button></div>`;
+ const h=`<div class='card'><div class='row'><b>${e(b.name)}</b><span><span class='tag ${b.status==='pending'?'':'ok'}'>${ST[b.status]}</span> <button class='s' onclick='cust=null;render()'>خروج</button></span></div><div class='qr'><div data-qr='${b.code}'></div></div>${b.status==='pending'?'<p>الحجز لسه مؤقت، هيتأكد من الموظف وبعدها تقدر تطلب.</p>':''}</div>`;
+ if(b.status==='pending'||b.status==='cancelled')return h;
+ if(b.status==='closed')return h+invoice(b);
+ if(b.status==='confirmed')return h+`<div class='card'><p>حجزك مؤكد ✅ الطلب من المينيو بيتفتح بعد ما الموظف يسجل حضورك ويديك رقم ترابيزة.</p></div>`;
+ if(!b.table)return h+`<div class='card'><p>تم تسجيل حضورك ✅ في انتظار رقم الترابيزة من الموظف، وبعدها تقدر تطلب.</p></div>`;
+ return h+`<div class='card'>ترابيزتك: <b>${e(b.table)}</b></div><div class='card'><h2>المينيو</h2>${MENU.map((m,i)=>`<div class='row' style='padding:6px 0'><span>${e(m[1])} <span class='mu'>${money(m[2])}</span></span><button class='s' onclick='reqItem(${b.id},${i})'>+ اطلب</button></div>`).join('')}</div>`+reqList(b)+acct(b)}
+function lines(b){return b.items.length?`<table>${b.items.map(i=>`<tr><td>${e(i.n)} × ${i.q}</td><td style='text-align:left'>${money(i.p*i.q)}</td></tr>`).join('')}</table>`:`<p class='mu'>لا توجد طلبات بعد</p>`}
+function minOf(b){return b.evMinc!=null?+b.evMinc:+((S.events.find(v=>v.title===b.evTitle)||{}).minc)||0}
+function bill(b){const t=tot(b),m=minOf(b)*b.guests,d=Math.max(t,m),r=d-b.paid,R="style='text-align:left'";
+ return `<table><tr><td>إجمالي الطلبات</td><td ${R}>${money(t)}</td></tr>${m?`<tr><td>الحد الأدنى (${b.guests} × ${money(minOf(b))})</td><td ${R}>${money(m)}</td></tr>`:''}<tr><td><b>الحساب${m&&t<m?' (الحد الأدنى)':''}</b></td><td ${R}><b>${money(d)}</b></td></tr><tr><td>مقدم الحجز المدفوع</td><td ${R}>− ${money(b.paid)}</td></tr><tr><td><b>${r>=0?'المتبقي للدفع':'رصيد للعميل'}</b></td><td ${R}><b>${money(Math.abs(r))}</b></td></tr></table>`}
+function acct(b){return `<div class='card'><h2>حسابك الحالي</h2>${lines(b)}<hr>${bill(b)}</div>`}
+function invoice(b){return `<div class='card'><h2>فاتورة – ${e(b.name)}</h2><p class='mu'>حجز ${b.code}${b.table?' · ترابيزة '+e(b.table):''}</p>${lines(b)}<hr>${bill(b)}</div>`}
+let sp='bk',cfm=null,proofImg=null;
+const pend=()=>S.bookings.filter(b=>b.status==='pending'),reqs=()=>S.bookings.filter(b=>b.req&&b.req.length&&b.status!=='closed'&&b.status!=='cancelled');
+const evKey=b=>{if(b.evId!=null)return b.evId;const v=S.events.find(x=>x.title===b.evTitle);return v?v.id:b.evTitle};
+function adminLogin(){if($('ap').value===PASS){admin=true;msg=''}else msg='باسورد غلط';render()}
+function revPend(){filt='pending';render();scrollTo(0,0)}
+function proofPick(i){pickImg(i,u=>{proofImg=u;const p=$('prp');p.src=u;p.style.display='block'})}
+function vBook(){
+ if(ticket){const b=B(ticket);return `<div class='card'><h2>تم استلام طلب الحجز ✅</h2><span class='tag'>حجز مؤقت – في انتظار تأكيد الموظف</span><p>احتفظ بالكود ده وقدّمه للموظف عند الحضور. الطلب من المينيو بيتفتح بعد ما الموظف يسجل دخولك ويديك ترابيزة:</p><div class='code'>${b.code}</div><div class='qr'><div data-qr='${b.code}'></div></div><p class='mu'>${e(b.name)} · ${b.guests} أفراد · ${e(b.evTitle)}</p><button class='s' onclick='ticket=null;render()'>حجز جديد</button></div>`}
+ return `<div class='card'><h2>حجز حفلة</h2><label>الحفلة</label><select id='bev'>${S.events.map(v=>`<option value='${v.id}' ${selEv==v.id?'selected':''}>${e(v.title)} – ${e(v.date)}${+v.minc?' – حد أدنى '+(+v.minc)+' للفرد':''}</option>`).join('')}</select><label>الاسم (ثنائي على الأقل)</label><input id='bn' placeholder='مثال: أحمد محمد'><label>رقم الواتساب</label><input id='bp' type='tel' inputmode='numeric' placeholder='01xxxxxxxxx'><label>عدد الأفراد</label><input id='bg' type='number' min='1' value='2'><label>صورة تحويل الحجز (اختياري)</label><input type='file' accept='image/*' onchange='proofPick(this)'><img id='prp' style='display:none;max-width:140px;border-radius:8px;margin-bottom:8px'><div class='err'>${msg}</div><button class='b' onclick='book()'>تأكيد طلب الحجز</button></div>`}
+function book(){
+ const n=$('bn').value.trim().replace(/\s+/g,' '),p=$('bp').value.replace(/\s/g,''),g=+$('bg').value,ev=S.events.find(v=>v.id==$('bev').value);
+ if(!ev)return;
+ if(n.split(' ').length<2){msg='اكتب الاسم ثنائي على الأقل';return render()}
+ if(!/^01\d{9}$/.test(p)){msg='رقم الموبايل لازم يكون 11 رقم ويبدأ بـ 01';return render()}
+ if(!(g>=1)){msg='اكتب عدد الأفراد';return render()}
+ const id=Date.now();let code;do{code=Math.random().toString(36).slice(2,8).toUpperCase()}while(S.bookings.some(b=>b.code===code));
+ S.bookings.push({id,code,name:n,phone:p,guests:g,evId:ev.id,evTitle:ev.title,evDate:ev.date,evMinc:+ev.minc||0,proof:proofImg,status:'pending',paid:0,table:'',items:[]});
+ proofImg=null;addCust(n,p,'حجز');save();try{localStorage.setItem('cafe_my',String(id))}catch(x){}ticket=id;msg='';render()}
+function scan(){const c=$('sc').value.trim().toUpperCase(),b=S.bookings.find(x=>x.code===c);if(!b)msg='كود غير موجود';else if(b.status==='pending')msg='الحجز لسه مؤقت، أكده الأول';else if(b.status==='cancelled')msg='الحجز ده ملغي';else if(b.status==='closed')msg='الحجز ده مقفول';else{b.status='arrived';save();msg='✅ تم تسجيل حضور '+b.name+' – الحساب في صفحة الفواتير'}render()}
+function cancelB(id){if(cfm!==id){cfm=id;return render()}B(id).status='cancelled';cfm=null;save();render()}
+function closeB(id){B(id).status='closed';save();render()}
+function addStaff(id){addItem(id,+$('it'+id).value,1)}
+function ticketBlob(b){return new Promise((ok,no)=>{try{const d=document.createElement('div');new QRCode(d,{text:b.code,width:320,height:320});const q=d.querySelector('canvas');
+ const c=document.createElement('canvas');c.width=640;c.height=860;const x=c.getContext('2d');
+ x.fillStyle='#fff';x.fillRect(0,0,640,860);x.fillStyle='#8b4a1f';x.fillRect(0,0,640,110);
+ x.direction='rtl';x.textAlign='center';x.fillStyle='#fff';x.font='bold 38px sans-serif';x.fillText('☕ '+S.cfg.name,320,70);
+ x.fillStyle='#222';x.font='bold 34px sans-serif';x.fillText('تأكيد حجز',320,170);
+ x.font='30px sans-serif';x.fillText(b.name,320,225);x.fillText(b.evTitle,320,270);if(b.evDate)x.fillText(b.evDate,320,315);x.fillText(b.guests+' أفراد',320,360);
+ x.drawImage(q,160,390,320,320);
+ x.font='bold 44px monospace';x.fillText(b.code,320,780);x.font='24px sans-serif';x.fillStyle='#666';x.fillText('قدّم الكود أو الـ QR عند الدخول',320,830);
+ c.toBlob(bl=>bl?ok(bl):no(),'image/png')}catch(z){no(z)}})}
+function showImg(u){let o=$('pv');if(o)o.remove();o=document.createElement('div');o.id='pv';o.style.cssText='position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:12px';o.innerHTML=`<img src='${u}' style='max-width:92vw;max-height:75vh;border-radius:12px;background:#fff'><div style='color:#fff'>اضغط مطولًا على الصورة لنسخها أو حفظها</div><button class='b'>إغلاق</button>`;o.querySelector('button').onclick=()=>o.remove();document.body.appendChild(o)}
+async function copyQR(id){const b=B(id);
+ try{await navigator.clipboard.write([new ClipboardItem({'image/png':ticketBlob(b)})]);toast('تم نسخ الصورة ✅ الصقها في الواتساب');return}catch(x){}
+ try{const bl=await ticketBlob(b),f=new File([bl],'booking-'+b.code+'.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});return}showImg(await durl(bl))}catch(x){toast('تعذر تجهيز الصورة')}}
+function bcard(b){const T2=b.status==='pending'||b.status==='cancelled'?'':'ok';
+ let h=`<div class='card'><div class='row'><b>${e(b.name)}</b><span class='tag ${T2}'>${ST[b.status]}</span></div><div class='mu'>${e(b.phone)} · ${b.guests} أفراد · ${e(b.evTitle)} · كود ${b.code}</div><div class='mu'>الحد الأدنى للفرد: ${money(minOf(b))} (من إعدادات الحفلة)</div>`;
+ if(b.proof)h+=`<div class='mu' style='margin-top:6px'>صورة التحويل:</div><img src='${e(b.proof)}' style='max-width:100%;max-height:260px;border-radius:10px'>`;
+ const cb=`<button class='s' onclick='cancelB(${b.id})'>${cfm===b.id?'اضغط مرة تانية لتأكيد الإلغاء':'إلغاء الحجز'}</button>`;
+ if(b.status==='pending')h+=`<label>المبلغ المدفوع (مقدم)</label><input id='pd${b.id}' type='number' min='0' value='0'><button class='b' onclick='conf(${b.id})'>تأكيد الحجز</button> ${cb}`;
+ else if(b.status==='confirmed'){const m=`أهلًا ${b.name} 🌟 تم تأكيد حجزك في ${S.cfg.name} – ${b.evTitle} (${b.evDate}) لعدد ${b.guests} أفراد. كود الحجز: ${b.code}. احتفظ بالكود وقدّمه عند الدخول. في انتظارك!`;
+  h+=`<div class='mu'>مقدم مدفوع: ${money(b.paid)}</div><p style='display:flex;gap:8px;flex-wrap:wrap'><button class='s' onclick='copyQR(${b.id})'>نسخ صورة الحجز و QR</button><a class='wa' target='_blank' rel='noopener' href='https://wa.me/20${b.phone.slice(1)}?text=${encodeURIComponent(m)}'>فتح الواتساب</a></p><div style='display:flex;gap:8px;flex-wrap:wrap'><input id='tb${b.id}' placeholder='رقم الترابيزة' style='width:120px;margin:0'><button class='s' onclick='arriveM(${b.id})'>تسجيل دخول يدوي</button> ${cb}</div>`}
+ else if(b.status==='arrived')h+=`<p class='mu'>حضر – الحساب في صفحة الفواتير</p>`;
+ else if(b.status==='closed')h+=`<p class='mu'>الفاتورة مقفولة – في صفحة الفواتير</p>`;
+ return h+'</div>'}
+function pBk(){const list=S.bookings.filter(b=>!b.walkin&&(filt==='all'||b.status===filt)).slice().reverse();
+ return `<div class='card noprint'><h2>تسجيل دخول العميل بالكود</h2><p class='mu'>اكتب كود الحجز أو امسح الـ QR بكاميرا الموبايل واكتب الكود.</p><div class='row'><input id='sc' placeholder='CODE' style='text-transform:uppercase;margin:0'><input id='st' placeholder='الترابيزة' style='margin:0;width:96px'><button class='b' onclick='scan()'>تأكيد</button></div><div class='err'>${msg}</div></div><div class='noprint'><select onchange='filt=this.value;render()'>${[['all','كل الحجوزات'],['pending','مؤقت'],['confirmed','مؤكد'],['arrived','حضر'],['closed','مقفول'],['cancelled','ملغي']].map(f=>`<option value='${f[0]}' ${filt===f[0]?'selected':''}>${f[1]}</option>`).join('')}</select></div>`+(list.map(bcard).join('')||`<p class='mu'>لا توجد حجوزات</p>`)}
+function icard(b){if(b.status==='closed')return invoice(b)+invWa(b);
+ return `<div class='card'><div class='row'><b>${e(b.name)}</b><span class='tag ok'>${ST[b.status]}</span></div><div class='mu'>${b.guests} أفراد · ${e(b.evTitle)} · كود ${b.code}</div><label>رقم الترابيزة</label><input value='${e(b.table)}' onchange='B(${b.id}).table=this.value;save()'><div class='row'><select id='it${b.id}' style='margin:0'>${MENU.map((m,i)=>`<option value='${i}'>${e(m[1])} – ${m[2]}</option>`).join('')}</select><button class='s' onclick='addStaff(${b.id})'>+ أضف</button></div>${acct(b,1)}<p><button class='s' onclick='staffOpen(${b.id})'>فتح طلباتي للعميل على هذا الجهاز</button></p><button class='b' onclick='closeB(${b.id})'>إنهاء وحساب الفاتورة</button></div>`}
+function pInv(){const op=S.bookings.filter(b=>b.status==='arrived').reverse(),cl=S.bookings.filter(b=>b.status==='closed'&&!b.settled).reverse();
+ return setlCard(cl)+`<h2>الحسابات المفتوحة</h2>`+(op.map(icard).join('')||`<p class='mu'>لا توجد حسابات مفتوحة. بعد تسجيل الحضور يظهر الحجز هنا.</p>`)+`<h2>الفواتير المقفولة</h2><p class='mu noprint'>للطباعة: Export → PDF من قائمة الـ Artifact.</p>`+(cl.map(icard).join('')||`<p class='mu'>لا توجد فواتير بعد</p>`)}
+function pRepEv(){const G={};S.events.forEach(v=>{G[v.id]={t:v.title,d:v.date,b:[]}});
+ S.bookings.forEach(b=>{const k=evKey(b);(G[k]=G[k]||{t:b.evTitle,d:b.evDate,b:[]}).b.push(b)});
+ const gs=a=>a.reduce((s,b)=>s+b.guests,0),R="style='text-align:left'";
+ return `<h2>تقارير الحفلات</h2>`+(Object.values(G).map(g=>{const act=g.b.filter(b=>b.status!=='cancelled'),att=act.filter(b=>b.status==='arrived'||b.status==='closed'),no=act.filter(b=>b.status==='confirmed'),pen=act.filter(b=>b.status==='pending'),can=g.b.length-act.length,dep=act.reduce((s,b)=>s+b.paid,0),rev=g.b.filter(b=>b.status==='closed').reduce((s,b)=>s+Math.max(tot(b)*(1+svcOf(b)/100),minOf(b)*b.guests),0);
+  return `<div class='card'><h2>${e(g.t)}</h2><div class='mu'>${e(g.d||'')}</div><table><tr><td>إجمالي الحجوزات (بدون الملغي)</td><td ${R}>${act.length} حجز · ${gs(act)} فرد</td></tr><tr><td>حضروا</td><td ${R}>${att.length} حجز · ${gs(att)} فرد</td></tr><tr><td>لم يحضروا (مؤكد ولم يسجل حضوره)</td><td ${R}>${no.length} حجز · ${gs(no)} فرد</td></tr><tr><td>مؤقت لم يتأكد</td><td ${R}>${pen.length} حجز · ${gs(pen)} فرد</td></tr><tr><td>ملغي</td><td ${R}>${can}</td></tr><tr><td>مقدمات الحجز المدفوعة</td><td ${R}>${money(dep)}</td></tr><tr><td>إيراد الفواتير المقفولة</td><td ${R}>${money(rev)}</td></tr></table></div>`}).join('')||`<p class='mu'>لا توجد حفلات</p>`)}
+function pSet(){return setCard()+menuCard()+galCard()+evCard()}
+function vAdmin(){
+ if(!admin)return `<div class='card'><h2>دخول الموظفين</h2><input id='ap' type='password' placeholder='الباسورد'><div class='err'>${msg}</div><button class='b' onclick='adminLogin()'>دخول</button></div>`;
+ const bg=(n)=>n?` <span class='tag' style='background:#c0392b;color:#fff'>${n}</span>`:'';
+ const sub=`<div class='noprint' style='display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px'>${[['bk','الحجوزات',pend().length],['inv','الفواتير',reqs().length],['rep','التقارير',0],['set','الإعدادات',0]].map(t=>`<button class='${sp===t[0]?'b':'s'}' onclick='sp="${t[0]}";msg="";render()'>${t[1]}${bg(t[2])}</button>`).join('')}<button class='s' onclick='admin=false;render()'>خروج</button></div>`;
+ return sub+({bk:pBk,inv:pInv,rep:pRep,set:pSet})[sp]()}
+function nt(){let h='';
+ if(admin&&view==='admin'){
+  if(sp==='bk'&&(can('bk_confirm')||can('bk_cancel')))h=pend().map(b=>`<div class='ntr'><div>🔔 حجز جديد: <b>${e(b.name)}</b> · ${b.guests} أفراد · ${e(b.evTitle)}</div><button class='b' onclick='revPend()'>مراجعة</button></div>`).join('');
+  else if(sp==='inv'&&can('inv_accept'))h=reqs().map(b=>`<div class='ntr'><div>🔔 طلب من <b>${e(b.name)}</b>${b.table?' · ترابيزة '+e(b.table):''}: ${b.req.map(r=>e(r.n)+' × '+r.q).join('، ')}</div><button class='b' onclick='accReq(${b.id})'>قبول</button></div>`).join('')}
+ let d=$('nt');
+ if(!h){if(d)d.remove();clearInterval(ntI);ntI=null;return}
+ if(!d){d=document.createElement('div');d.id='nt';document.body.appendChild(d)}
+ d.innerHTML=h;if(!ntI){beep();ntI=setInterval(beep,2000)}}
+addEventListener('storage',ev=>{if(ev.key===K&&view==='admin'){const a=document.activeElement;if(!a||!/INPUT|TEXTAREA|SELECT/.test(a.tagName))setTimeout(render,50)}});
+let setOpen=false,cfs=false,rf='',rt='';
+if(!S.settlements)S.settlements=[];
+function closeB(id){const b=B(id);b.status='closed';b.closedAt=Date.now();save();render()}
+function invMsg(b){const o=tot(b),mn=minOf(b)*b.guests,sv=Math.round(o*svcOf(b))/100,bl=Math.max(o+sv,mn),r=bl-b.paid;
+ return ['🧾 فاتورة '+S.cfg.name,'الاسم: '+b.name,'الحفلة: '+b.evTitle+(b.table?' · ترابيزة '+b.table:''),'',...b.items.map(i=>'• '+i.n+' × '+i.q+' = '+money(i.p*i.q)),'','إجمالي الطلبات: '+money(o),...(sv?['ضريبة الخدمة ('+svcOf(b)+'%): '+money(sv)]:[]),...(mn?['الحد الأدنى ('+b.guests+' × '+money(minOf(b))+'): '+money(mn)]:[]),'الحساب: '+money(bl),'مقدم الحجز: −'+money(b.paid),(r>=0?'المتبقي المدفوع: ':'رصيد للعميل: ')+money(Math.abs(r)),'','شكرًا لزيارتكم 🌟'].join('\n')}
+function invWa(b){return `<p class='noprint'><a class='wa' target='_blank' rel='noopener' href='https://wa.me/20${b.phone.slice(1)}?text=${encodeURIComponent(invMsg(b))}'>إرسال الفاتورة على الواتساب</a></p>`}
+const rowOf=b=>{const o=tot(b),sv=Math.round(o*svcOf(b))/100,bl=Math.max(o+sv,minOf(b)*b.guests);return{n:b.name,c:b.code,t:b.table||'',g:b.guests,o,bl,sv,dp:b.paid,cash:bl-b.paid}};
+function repHtml(rows){const s=rows.reduce((a,r)=>({n:a.n+1,g:a.g+r.g,o:a.o+r.o,x:a.x+r.bl-r.o-(r.sv||0),bl:a.bl+r.bl,sv:a.sv+(r.sv||0),dp:a.dp+r.dp,c:a.c+r.cash}),{n:0,g:0,o:0,x:0,bl:0,sv:0,dp:0,c:0}),R="style='text-align:left'";
+ const L=(l,v,b)=>`<tr><td>${b?'<b>'+l+'</b>':l}</td><td ${R}>${b?'<b>'+v+'</b>':v}</td></tr>`;
+ return `<table>${L('عدد الفواتير (الحجوزات)',s.n+' · '+s.g+' فرد')}${L('إجمالي الطلبات',money(s.o))}${L('فرق الحد الأدنى',money(s.x))}${L('إجمالي الحسابات',money(s.bl),1)}${s.sv?L('ضريبة الخدمة على الطلبات',money(s.sv)):''}${L('مقدمات الحجز (مدفوعة مسبقًا)',money(s.dp))}${L('المدفوع نقدًا عند الحساب',money(s.c),1)}</table><div style='overflow-x:auto;margin-top:8px'><table class='dt'><tr><th>العميل</th><th>الطلبات</th><th>الحساب</th><th>المقدم</th><th>نقدي</th></tr>${rows.map(r=>`<tr><td>${e(r.n)}<div class='mu'>${e(r.c)}${r.t?' · ت '+e(r.t):''}</div></td><td>${money(r.o)}</td><td>${money(r.bl)}</td><td>${money(r.dp)}</td><td>${money(r.cash)}</td></tr>`).join('')}</table></div>`}
+function _setl0(cl){return `<div class='card'><div class='row'><b>🧮 تصفية الفواتير</b><button class='s noprint' onclick='setOpen=!setOpen;cfs=false;render()'>${setOpen?'إخفاء':'عرض التصفية'}</button></div>`+(setOpen?(cl.length?repHtml(cl.map(rowOf))+`<button class='b noprint' style='margin-top:10px' onclick='doSettle()'>${cfs?'اضغط مرة تانية لتأكيد الإقفال':'إقفال التصفية وإخفاء الفواتير'}</button><p class='mu noprint'>الإقفال بيخفي الفواتير من الصفحة دي وبيحفظها في التقارير ← سجل التصفيات.</p>`:`<p class='mu'>لا توجد فواتير مقفولة للتصفية.</p>`):'')+`</div>`}
+function doSettle(){const cl=S.bookings.filter(b=>b.status==='closed'&&!b.settled);if(!cl.length)return;if(!cfs){cfs=true;return render()}const id=Date.now();S.settlements.push({id,at:id,rows:cl.map(rowOf)});cl.forEach(b=>{b.settled=id});cfs=false;setOpen=false;save();render()}
+const dstr=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
+function setRange(d){const n=new Date();rt=dstr(n);rf=dstr(new Date(n.getTime()-(d-1)*864e5));render()}
+function applyRange(){rf=$('rf').value;rt=$('rt').value;render()}
+function pPeriod(){
+ let h=`<div class='card'><h2>تقرير فترة (كل المدخلات)</h2><div class='row'><div style='flex:1'><label>من</label><input id='rf' type='date' value='${rf}'></div><div style='flex:1'><label>إلى</label><input id='rt' type='date' value='${rt}'></div></div><div style='display:flex;gap:6px;flex-wrap:wrap'><button class='b' onclick='applyRange()'>عرض</button><button class='s' onclick='setRange(1)'>اليوم</button><button class='s' onclick='setRange(7)'>آخر 7 أيام</button><button class='s' onclick='setRange(30)'>آخر 30 يوم</button></div></div>`;
+ if(!rf||!rt)return h;
+ const a=new Date(rf+'T00:00:00').getTime(),z=new Date(rt+'T23:59:59').getTime(),R="style='text-align:left'";
+ const bk=S.bookings.filter(b=>b.id>=a&&b.id<=z),cl=S.bookings.filter(b=>{const t=b.closedAt||b.id;return b.status==='closed'&&t>=a&&t<=z});
+ const dep=bk.filter(b=>b.status!=='cancelled').reduce((s,b)=>s+b.paid,0),gs=bk.reduce((s,b)=>s+b.guests,0);
+ h+=`<div class='card'><h2>الحجوزات المسجلة في الفترة</h2><table><tr><td>عدد الحجوزات</td><td ${R}>${bk.length} · ${gs} فرد</td></tr>${Object.keys(ST).map(k=>`<tr><td>${ST[k]}</td><td ${R}>${bk.filter(b=>b.status===k).length}</td></tr>`).join('')}<tr><td><b>مقدمات الحجز المدفوعة</b></td><td ${R}><b>${money(dep)}</b></td></tr></table></div>`;
+ h+=`<div class='card'><h2>الفواتير المقفولة في الفترة</h2>${cl.length?repHtml(cl.map(rowOf)):`<p class='mu'>لا توجد فواتير</p>`}</div>`;
+ const M={};cl.forEach(b=>b.items.forEach(i=>{const m=M[i.n]=M[i.n]||{q:0,a:0};m.q+=i.q;m.a+=i.p*i.q}));
+ const it=Object.entries(M).sort((x,y)=>y[1].a-x[1].a);
+ h+=`<div class='card'><h2>الأصناف المباعة</h2>${it.length?`<table class='dt'><tr><th>الصنف</th><th>الكمية</th><th>القيمة</th></tr>${it.map(x=>`<tr><td>${e(x[0])}</td><td>${x[1].q}</td><td>${money(x[1].a)}</td></tr>`).join('')}</table>`:`<p class='mu'>لا توجد مبيعات</p>`}</div>`;
+ h+=`<div class='card'><h2>تفاصيل الحجوزات</h2>${bk.length?`<div style='overflow-x:auto'><table class='dt'><tr><th>التاريخ</th><th>الاسم</th><th>الحفلة</th><th>أفراد</th><th>الحالة</th><th>المقدم</th></tr>${bk.map(b=>`<tr><td>${new Date(b.id).toLocaleDateString('ar-EG')}</td><td>${e(b.name)}<div class='mu'>${e(b.phone)}</div></td><td>${e(b.evTitle)}</td><td>${b.guests}</td><td>${ST[b.status]}</td><td>${money(b.paid)}</td></tr>`).join('')}</table></div>`:`<p class='mu'>لا توجد حجوزات</p>`}</div>`;
+ return h}
+function pHist(){const L=S.settlements.slice().reverse();return `<div class='card'><h2>سجل التصفيات</h2>`+(L.length?L.map(s=>`<details style='margin-bottom:8px'><summary>${new Date(s.at).toLocaleString('ar-EG')} · ${s.rows.length} فاتورة · نقدي ${money(s.rows.reduce((a,r)=>a+r.cash,0))}</summary>${repHtml(s.rows)}</details>`).join(''):`<p class='mu'>لا توجد تصفيات بعد</p>`)+`</div>`}
+function pRep(){return pPeriod()+pHist()+pRepEv()}
+let impRows=null,mcf=false;
+const _L={},XLS='https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js',PDFJS='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',PDFW='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+const loadJs=u=>_L[u]||(_L[u]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=()=>{delete _L[u];no()};document.head.appendChild(s)}));
+const toNum=v=>{const s=String(v==null?'':v).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace('٫','.').replace(/[^\d.]/g,'');const n=parseFloat(s);return isNaN(n)?null:n};
+function rowsFromSheet(ws,def){const a=XLSX.utils.sheet_to_json(ws,{header:1,defval:''}).filter(r=>r.some(c=>String(c).trim()!==''));if(!a.length)return[];
+ const h=a[0].map(c=>String(c).trim().toLowerCase()),fd=(...k)=>h.findIndex(c=>k.some(x=>c.includes(x)));
+ let ci=fd('قسم','فئة','تصنيف','category','type'),ni=fd('صنف','اسم','منتج','item','name','product'),pi=fd('سعر','price','ثمن'),rows=a;
+ if(ni>=0&&pi>=0)rows=a.slice(1);else{const w=Math.max(...a.map(r=>r.length));if(w>=3){ci=0;ni=1;pi=2}else{ci=-1;ni=0;pi=1}}
+ let last=def;
+ return rows.map(r=>{const c=ci>=0?String(r[ci]==null?'':r[ci]).trim():'';if(c)last=c;return[c||last,String(r[ni]==null?'':r[ni]).trim(),toNum(r[pi])]}).filter(x=>x[1]&&x[2]!==null)}
+function rowsFromLines(L){const rows=[];let cat='عام';
+ for(const l of L){const m=l.match(/^(.*?)[\s.…·\-–—:_]*([0-9٠-٩]+(?:[.,٫][0-9٠-٩]+)?)\s*(?:ج\.?م\.?|جنيه|EGP|LE)?$/i);
+  if(m&&m[1].trim().length>=2&&!/^[0-9٠-٩\s.,]+$/.test(m[1])){const n=toNum(m[2]);if(n!==null){rows.push([cat,m[1].replace(/[\s.…·\-–—:_]+$/,'').trim(),n]);continue}}
+  if(!m&&l.length>=2&&l.length<=40)cat=l.replace(/[:\-–—_.]+$/,'').trim()||cat}
+ return rows}
+async function rowsFromPdf(buf){await loadJs(PDFJS);const lib=window.pdfjsLib;lib.GlobalWorkerOptions.workerSrc=PDFW;
+ const doc=await lib.getDocument({data:new Uint8Array(buf)}).promise,L=[];
+ for(let p=1;p<=doc.numPages;p++){const tc=await(await doc.getPage(p)).getTextContent(),Y={};
+  tc.items.forEach(it=>{if(!it.str.trim())return;const y=Math.round(it.transform[5]/4);(Y[y]=Y[y]||[]).push(it)});
+  Object.keys(Y).map(Number).sort((a,b)=>b-a).forEach(y=>{const its=Y[y],ar=its.some(i=>/[\u0600-\u06FF]/.test(i.str));its.sort((a,b)=>ar?b.transform[4]-a.transform[4]:a.transform[4]-b.transform[4]);L.push(its.map(i=>i.str.trim()).join(' ').replace(/\s+/g,' ').trim())})}
+ return rowsFromLines(L)}
+async function menuFile(inp){const f=inp.files[0];if(!f)return;inp.value='';toast('جاري قراءة الملف...');
+ try{let rows;if(f.name.toLowerCase().endsWith('.pdf'))rows=await rowsFromPdf(await f.arrayBuffer());
+  else{await loadJs(XLS);const wb=XLSX.read(await f.arrayBuffer(),{type:'array',codepage:65001});rows=wb.SheetNames.flatMap(s=>rowsFromSheet(wb.Sheets[s],wb.SheetNames.length>1?s:'عام'))}
+  if(!rows.length){toast('مفيش أصناف اتقرت من الملف (الـ PDF لازم يكون فيه نص مش صورة)');return}
+  impRows=rows;mo=true;render();toast('تمت قراءة '+rows.length+' صنف – راجعهم قبل الاعتماد')}catch(x){toast('تعذر قراءة الملف')}}
+function impApply(rep){const rows=impRows.filter(r=>r[1]).map(r=>[r[0]||'عام',r[1],+r[2]||0]);
+ if(rep)MENU.splice(0);rows.forEach(r=>{const x=MENU.find(m=>m[1]===r[1]&&m[0]===r[0]);x?x[2]=r[2]:MENU.push(r)});
+ impRows=null;mo=true;save();render();toast('تم اعتماد المينيو ✅')}
+function impCard(){if(!impRows)return '';return `<div class='card' style='border-color:var(--ac)'><b>معاينة المينيو المستورد (${impRows.length} صنف)</b><p class='mu'>راجع وعدّل أو احذف أي صف قبل الاعتماد.</p>${impRows.map((r,i)=>`<div class='row' style='gap:4px;padding:3px 0'><input value='${e(r[0])}' style='width:28%;margin:0' onchange='impRows[${i}][0]=this.value.trim()'><input value='${e(r[1])}' style='flex:1;margin:0' onchange='impRows[${i}][1]=this.value.trim()'><input type='number' value='${r[2]}' style='width:68px;margin:0' onchange='impRows[${i}][2]=+this.value||0'><button class='s' onclick='impRows.splice(${i},1);render()'>✕</button></div>`).join('')}<div style='display:flex;gap:6px;flex-wrap:wrap;margin-top:10px'><button class='b' onclick='impApply(1)'>استبدال المينيو بالكامل</button><button class='s' onclick='impApply(0)'>إضافة للمينيو الحالي</button><button class='s' onclick='impRows=null;render()'>إلغاء</button></div></div>`}
+function mEdit(i,k,el){const v=el.value.trim();if(k===2)MENU[i][2]=+v||0;else if(v)MENU[i][k]=v;else el.value=MENU[i][k];save()}
+function delAllMenu(){if(!mcf){mcf=true;mo=true;return render()}MENU.splice(0);mcf=false;mo=true;save();render()}
+function menuCard(){return `<details class='card noprint' ${mo||impRows?'open':''}><summary><b>إدارة المينيو</b> <span class='mu'>(${MENU.length} صنف)</span></summary><div class='note' style='margin-top:8px'>رفع المينيو من ملف: Excel أو CSV (أعمدة: القسم | الصنف | السعر) أو PDF فيه نص. هتراجع الأصناف قبل الاعتماد.</div><input type='file' accept='.xlsx,.xls,.csv,.pdf' onchange='menuFile(this)'>${impCard()}${MENU.map((m,i)=>`<div class='row' style='gap:4px;padding:3px 0'><input value='${e(m[0])}' style='width:28%;margin:0' onchange='mEdit(${i},0,this)'><input value='${e(m[1])}' style='flex:1;margin:0' onchange='mEdit(${i},1,this)'><input type='number' min='0' value='${m[2]}' style='width:68px;margin:0' onchange='mEdit(${i},2,this)'><button class='s' onclick='delMenu(${i})'>حذف</button></div>`).join('')}<hr><input id='mc' placeholder='القسم (مثال: قهوة)'><input id='mn' placeholder='اسم الصنف'><input id='mp' type='number' min='0' placeholder='السعر'><button class='b' onclick='addMenu()'>إضافة صنف</button>${MENU.length?`<hr><button class='s' style='color:#c0392b' onclick='delAllMenu()'>${mcf?'اضغط مرة تانية لحذف المينيو بالكامل':'حذف المينيو بالكامل'}</button>`:''}</details>`}
+const JSPDF='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
+async function invPdf(b){await loadJs(JSPDF);const o=tot(b),m=minOf(b),mn=m*b.guests,sv=Math.round(o*svcOf(b))/100,bl=Math.max(o+sv,mn),r=bl-b.paid;
+ const T=[['إجمالي الطلبات',money(o)]];if(sv)T.push(['ضريبة الخدمة ('+svcOf(b)+'%)','+'+money(sv)]);if(mn)T.push(['الحد الأدنى ('+b.guests+' × '+money(m)+')',money(mn)]);T.push(['الحساب'+(mn&&o+sv<mn?' (الحد الأدنى)':''),money(bl),1],['مقدم الحجز','−'+money(b.paid)],[r>=0?'المتبقي للدفع':'رصيد للعميل',money(Math.abs(r)),1]);
+ const W=600,H=260+Math.max(b.items.length,1)*36+T.length*40+70,c=document.createElement('canvas');c.width=W*2;c.height=H*2;const x=c.getContext('2d');x.scale(2,2);x.direction='rtl';
+ x.fillStyle='#fff';x.fillRect(0,0,W,H);x.fillStyle='#8b4a1f';x.fillRect(0,0,W,90);x.fillStyle='#fff';x.textAlign='center';x.font='bold 34px sans-serif';x.fillText('☕ '+S.cfg.name,W/2,56);
+ x.fillStyle='#222';x.font='bold 28px sans-serif';x.fillText('فاتورة',W/2,140);
+ x.textAlign='right';x.font='22px sans-serif';let y=185;x.fillText('العميل: '+b.name,W-30,y);y+=34;x.fillText('الحفلة: '+b.evTitle+(b.table?' · ترابيزة '+b.table:''),W-30,y);y+=20;x.fillStyle='#8b4a1f';x.fillRect(30,y,W-60,2);y+=34;
+ x.fillStyle='#222';b.items.forEach(i=>{x.textAlign='right';x.fillText(i.n+' × '+i.q,W-30,y);x.textAlign='left';x.fillText(money(i.p*i.q),30,y);y+=36});
+ if(!b.items.length){x.textAlign='right';x.fillText('لا توجد طلبات',W-30,y);y+=36}
+ y+=6;x.fillStyle='#8b4a1f';x.fillRect(30,y-24,W-60,2);y+=14;
+ T.forEach(t=>{x.fillStyle='#222';x.font=(t[2]?'bold ':'')+'22px sans-serif';x.textAlign='right';x.fillText(t[0],W-30,y);x.textAlign='left';x.fillText(t[1],30,y);y+=40});
+ x.textAlign='center';x.fillStyle='#666';x.font='20px sans-serif';x.fillText('شكرًا لزيارتكم 🌟',W/2,H-24);
+ const p=new window.jspdf.jsPDF({unit:'px',format:[W,H],orientation:'p'});p.addImage(c.toDataURL('image/jpeg',.92),'JPEG',0,0,W,H);return p.output('blob')}
+async function sendInvPdf(id){const b=B(id);toast('جاري تجهيز الفاتورة PDF...');
+ try{const bl=await invPdf(b),nm='invoice-'+b.code+'.pdf',f=new File([bl],nm,{type:'application/pdf'});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:'فاتورة '+S.cfg.name});return}catch(x){if(x&&x.name==='AbortError')return}}
+  const d=typeof claude!=='undefined'?await claude.use('downloads').catch(()=>null):null;if(!d){const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=nm;document.body.appendChild(a);a.click();a.remove();toast('تم تنزيل الفاتورة ✅ أرفقها في محادثة الواتساب');return}
+  await d.save({filename:nm,data:bl});toast('تم حفظ الفاتورة ✅ أرفقها في محادثة الواتساب')
+ }catch(x){toast('تعذر تجهيز أو حفظ الفاتورة')}}
+function invWa(b){return `<p class='noprint' style='display:flex;gap:8px;flex-wrap:wrap'><button class='b' onclick='sendInvPdf(${b.id})'>📄 فاتورة PDF</button><a class='wa' target='_blank' rel='noopener' href='https://wa.me/20${b.phone.slice(1)}?text=${encodeURIComponent('أهلًا '+b.name+'، مرفق فاتورتك من '+S.cfg.name+' (PDF) 🧾')}'>فتح محادثة الواتساب</a></p><p class='mu noprint'>اضغط «فاتورة PDF» لمشاركتها (اختار واتساب) أو حفظها، وبعدها أرفقها في المحادثة.</p>`}
+if(!S.users)S.users=[];
+let cu=null;
+const PERMS=[['bk_view','عرض الحجوزات'],['bk_confirm','تأكيد الحجز وتسجيل المقدم'],['bk_cancel','إلغاء الحجز'],['bk_checkin','تسجيل دخول العميل (الحضور)'],['bk_wa','نسخ صورة الحجز والواتساب'],['inv_view','عرض الفواتير'],['inv_table','ربط الترابيزة وإضافة أصناف'],['inv_accept','قبول طلبات العملاء'],['inv_delitem','حذف صنف من الحساب'],['inv_walkin','قبول طلبات فتح ترابيزة بدون حجز'],['inv_close','إنهاء الفاتورة'],['inv_pdf','إرسال الفاتورة PDF'],['inv_settle','تصفية الفواتير والإقفال'],['rep_view','التقارير'],['set_place','بيانات المكان واللوجو'],['set_menu','المينيو'],['set_gallery','المعرض'],['set_events','الحفلات والإعلانات'],['cust_view','عرض بيانات العملاء'],['cust_export','تصدير بيانات العملاء'],['users_manage','إدارة المستخدمين والصلاحيات']];
+const can=k=>!!cu&&(!!cu.owner||!!(cu.perms&&cu.perms[k])),anySet=()=>['set_place','set_menu','set_gallery','set_events'].some(can);
+function setlCard(cl){return can('inv_settle')?_setl0(cl):''}
+function adminLogin(){const u=S.users.find(x=>x.active!==false&&x.username===$('au').value.trim()&&x.pass===$('ap').value);if(u){cu=u;admin=true;msg='';sp=''}else msg='اسم المستخدم أو الباسورد غلط';render()}
+function adminOut(){cu=null;admin=false;msg='';render()}
+function gp(el){sp=el.dataset.k;msg='';render()}
+function logoPick(i){pickImg(i,u=>{S.cfg.logo=u;save();const p=$('lgp');p.src=u;p.style.display='block'})}
+function rmLogo(){S.cfg.logo='';save();render()}
+function vAdmin(){
+ if(!admin||!cu)return `<div class='card'><h2>دخول الموظفين</h2><label>اسم المستخدم</label><input id='au' dir='ltr' placeholder='admin'><label>الباسورد</label><input id='ap' type='password' dir='ltr'><div class='err'>${msg}</div><button class='b' onclick='adminLogin()'>دخول</button><p class='mu'>التجريبي: admin / 1234</p></div>`;
+ const tabs=[['bk','الحجوزات',can('bk_view'),pend().length],['inv','الفواتير',can('inv_view'),reqs().length+walks().length],['rep','التقارير',can('rep_view'),0],['set','الإعدادات',anySet(),0],['cust','العملاء',can('cust_view'),0],['users','المستخدمون',can('users_manage'),0]].filter(t=>t[2]);
+ if(!tabs.length)return `<div class='card'><p>لا توجد صلاحيات لهذا المستخدم. كلّم المالك.</p><button class='s' onclick='adminOut()'>خروج</button></div>`;
+ if(!tabs.some(t=>t[0]===sp))sp=tabs[0][0];
+ const bg=n=>n?` <span class='tag' style='background:#c0392b;color:#fff'>${n}</span>`:'';
+ const sub=`<div class='noprint' style='display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:10px'>${tabs.map(t=>`<button class='${sp===t[0]?'b':'s'}' data-k='${t[0]}' onclick='gp(this)'>${t[1]}${bg(t[3])}</button>`).join('')}<span class='mu'>👤 ${e(cu.name)}</span><button class='s' onclick='adminOut()'>خروج</button></div>`;
+ return sub+({bk:pBk,inv:pInv,rep:pRep,set:pSet,users:pUsers,cust:pCust})[sp]()}
+function pSet(){return (can('set_place')?setCard():'')+(can('set_menu')?menuCard():'')+(can('set_gallery')?galCard():'')+(can('set_events')?evCard():'')}
+function pUsers(){return `<div class='card'><h2>مستخدم جديد</h2><input id='un_n' placeholder='الاسم'><input id='un_u' dir='ltr' placeholder='اسم المستخدم (إنجليزي بدون مسافات)'><input id='un_p' dir='ltr' placeholder='الباسورد (4 حروف على الأقل)'><div class='err'>${msg}</div><button class='b' onclick='addUser()'>إضافة المستخدم</button><p class='mu'>المستخدم الجديد يبدأ بدون أي صلاحية؛ علّم الصلاحيات من كارته بعد الإضافة.</p></div>`+S.users.map(u=>`<div class='card'><div class='row'><b>${e(u.name)}</b><span class='tag ${u.active===false?'':'ok'}'>${u.owner?'مالك':(u.active===false?'موقوف':'نشط')}</span></div><label>الاسم</label><input value='${e(u.name)}' data-f='name' onchange='uf(${u.id},this)'><label>اسم المستخدم</label><input value='${e(u.username)}' dir='ltr' data-f='username' onchange='uf(${u.id},this)'><label>الباسورد</label><input type='password' value='${e(u.pass)}' dir='ltr' data-f='pass' onchange='uf(${u.id},this)'><label>الصلاحيات</label><div style='display:grid;grid-template-columns:1fr 1fr;gap:6px'>${PERMS.map(p=>`<label style='display:flex;gap:6px;align-items:center;font-size:.85rem'><input type='checkbox' data-k='${p[0]}' ${u.owner||(u.perms&&u.perms[p[0]])?'checked':''} ${u.owner?'disabled':''} onchange='setPerm(${u.id},this)' style='width:auto;margin:0'>${p[1]}</label>`).join('')}</div>${u.owner?'<p class="mu">المالك عنده كل الصلاحيات دايمًا.</p>':`<div style='display:flex;gap:6px;flex-wrap:wrap;margin-top:8px'><button class='s' onclick='permAll(${u.id},1)'>تحديد الكل</button><button class='s' onclick='permAll(${u.id},0)'>مسح الكل</button><button class='s' onclick='togU(${u.id})'>${u.active===false?'تفعيل':'إيقاف'}</button><button class='s' onclick='delUser(${u.id})'>${cfm==='u'+u.id?'اضغط مرة تانية للحذف':'حذف'}</button></div>`}</div>`).join('')}
+function addUser(){const n=$('un_n').value.trim(),u=$('un_u').value.trim(),p=$('un_p').value;if(!n||!/^[A-Za-z0-9_.-]+$/.test(u)||p.length<4){msg='اكتب الاسم، واسم مستخدم إنجليزي بدون مسافات، وباسورد 4 حروف على الأقل';return render()}if(S.users.some(x=>x.username===u)){msg='اسم المستخدم موجود';return render()}S.users.push({id:Date.now(),name:n,username:u,pass:p,perms:{},active:true});msg='';save();render()}
+function uf(id,el){if(!can('users_manage'))return;const u=S.users.find(x=>x.id===id),f=el.dataset.f,v=el.value.trim();if(!u||(u.owner&&cu&&!cu.owner))return;if(!v||(f==='username'&&S.users.some(x=>x.id!==id&&x.username===v))){el.value=u[f];return}u[f]=f==='pass'?el.value:v;save()}
+function setPerm(id,el){if(!can('users_manage'))return;const u=S.users.find(x=>x.id===id);if(!u||u.owner)return;u.perms=u.perms||{};u.perms[el.dataset.k]=el.checked;save()}
+function permAll(id,v){if(!can('users_manage'))return;const u=S.users.find(x=>x.id===id);if(!u||u.owner)return;u.perms={};if(v)PERMS.forEach(p=>{u.perms[p[0]]=true});save();render()}
+function togU(id){if(!can('users_manage'))return;const u=S.users.find(x=>x.id===id);if(!u||u.owner)return;u.active=u.active===false;save();render()}
+function delUser(id){if(!can('users_manage'))return;const u=S.users.find(x=>x.id===id);if(!u||u.owner)return;if(cfm!=='u'+id){cfm='u'+id;return render()}S.users=S.users.filter(x=>x.id!==id);cfm=null;save();render()}
+const RM=[[/conf\(/,'bk_confirm'],[/cancelB\(/,'bk_cancel'],[/scan\(/,'bk_checkin'],[/arrived/,'bk_checkin'],[/copyQR\(/,'bk_wa'],[/addStaff\(/,'inv_table'],[/closeB\(/,'inv_close'],[/accReq\(/,'inv_accept'],[/sendInvPdf\(/,'inv_pdf']];
+function applyPerms(){const hide=el=>{el.style.display='none'};
+ document.querySelectorAll('main [onclick],#nt [onclick]').forEach(el=>{const o=el.getAttribute('onclick');for(const r of RM)if(r[0].test(o)&&!can(r[1])){hide(el);return}});
+ document.querySelectorAll('main a.wa').forEach(a=>{if(!can(sp==='inv'?'inv_pdf':'bk_wa'))hide(a)});
+ if(!can('bk_confirm'))document.querySelectorAll('main input[id^=pd]').forEach(i=>{hide(i);if(i.previousElementSibling&&i.previousElementSibling.tagName==='LABEL')hide(i.previousElementSibling)});
+ if(!can('bk_checkin')){const c=document.querySelector('main .card:has(#sc)');if(c)hide(c)}
+ if(!can('inv_table')){document.querySelectorAll('main input[onchange*=".table="]').forEach(i=>{i.disabled=true});document.querySelectorAll('main .row:has(select[id^=it])').forEach(hide)}}
+function chrome(){const n=$('nav');if(n&&S.cfg.logo&&!n.querySelector('.lg')){const i=document.createElement('img');i.className='lg';i.src=S.cfg.logo;i.style.cssText='height:34px;width:34px;border-radius:50%;object-fit:cover;flex:none';n.prepend(i)}
+ if(view==='admin'&&admin&&cu)applyPerms()}
+RM.push([/staffOpen\(/,'bk_checkin']);
+function staffOpen(id){if(!can('bk_checkin'))return;const b=B(id);if(!b)return;if(!b.table){toast('اكتب رقم الترابيزة الأول');return}cust=b.code;go('order')}
+function _vo0(){const my=(()=>{try{return+localStorage.getItem('cafe_my')}catch(x){return 0}})(),b=(cust&&S.bookings.find(x=>x.code===cust))||S.bookings.find(x=>x.id===my);
+ if(!b)return `<div class='card'><h2>طلباتي</h2><p>الطلب من المينيو بيتفتح بعد ما الموظف يسجل دخولك ويديك رقم ترابيزة. لو حجزت من الجهاز ده هتلاقي حجزك هنا تلقائيًا، ولو حجزت من جهاز تاني اطلب من الموظف يفتحها لك.</p></div>`;
+ const h=`<div class='card'><div class='row'><b>${e(b.name)}</b><span><span class='tag ${b.status==='pending'?'':'ok'}'>${ST[b.status]}</span>${cust?` <button class='s' onclick='cust=null;render()'>إغلاق</button>`:''}</span></div><div class='qr'><div data-qr='${b.code}'></div></div>${b.status==='pending'?'<p>الحجز لسه مؤقت، هيتأكد من الموظف وبعدها تقدر تطلب.</p>':''}</div>`;
+ if(b.status==='pending'||b.status==='cancelled')return h;
+ if(b.status==='closed')return h+invoice(b);
+ if(b.status==='confirmed')return h+`<div class='card'><p>حجزك مؤكد ✅ الطلب من المينيو بيتفتح بعد ما الموظف يسجل دخولك ويديك رقم ترابيزة.</p></div>`;
+ if(!b.table)return h+`<div class='card'><p>تم تسجيل دخولك ✅ في انتظار رقم الترابيزة من الموظف، وبعدها تقدر تطلب.</p></div>`;
+ return h+`<div class='card'>ترابيزتك: <b>${e(b.table)}</b></div><div class='card'><h2>المينيو</h2>${MENU.map((m,i)=>`<div class='row' style='padding:6px 0'><span>${e(m[1])} <span class='mu'>${money(m[2])}</span></span><button class='s' onclick='reqItem(${b.id},${i})'>+ اطلب</button></div>`).join('')}</div>`+reqList(b)+acct(b)}
+RM.push([/arriveM\(/,'bk_checkin'],[/delItem\(/,'inv_delitem']);
+const mine=b=>{try{return+localStorage.getItem('cafe_my')===b.id}catch(x){return false}};
+function scan(){const c=$('sc').value.trim().toUpperCase(),t=$('st').value.trim(),b=S.bookings.find(x=>x.code===c);if(!b)msg='كود غير موجود';else if(b.status==='pending')msg='الحجز لسه مؤقت، أكده الأول';else if(b.status==='cancelled')msg='الحجز ده ملغي';else if(b.status==='closed')msg='الحجز ده مقفول';else if(!t&&!b.table)msg='اكتب رقم الترابيزة مع تأكيد الدخول';else{b.status='arrived';if(t)b.table=t;save();msg='✅ تم تسجيل دخول '+b.name+' · ترابيزة '+b.table}render()}
+function arriveM(id){if(!can('bk_checkin'))return;const t=$('tb'+id).value.trim();if(!t){toast('اكتب رقم الترابيزة');return}const b=B(id);b.status='arrived';b.table=t;save();render()}
+function reqList(b){return b.req&&b.req.length?`<div class='card'><h2>⏳ في انتظار قبول الموظف</h2><table>${b.req.map((r,i)=>`<tr><td>${e(r.n)} × ${r.q}</td><td style='text-align:left'><button class='s' onclick='delReq(${b.id},${i})'>حذف</button></td></tr>`).join('')}</table></div>`:''}
+function delReq(id,i){const b=B(id);if(!b||!b.req||!b.req[i]||b.status==='closed'||!(cust===b.code||mine(b)))return;b.req.splice(i,1);save();render()}
+function lines(b,d){return b.items.length?`<table>${b.items.map((i,k)=>`<tr><td>${e(i.n)} × ${i.q}</td><td style='text-align:left'>${money(i.p*i.q)}${d?` <button class='s' onclick='delItem(${b.id},${k})'>✕</button>`:''}</td></tr>`).join('')}</table>`:`<p class='mu'>لا توجد طلبات بعد</p>`}
+function acct(b,d){return `<div class='card'><h2>حسابك الحالي</h2>${lines(b,d)}<hr>${bill(b)}</div>`}
+function delItem(id,k){if(!can('inv_delitem'))return;const b=B(id);if(!b||b.status!=='arrived'||!b.items[k])return;b.items.splice(k,1);save();render()}
+function showAds(){adQ=S.events.filter(v=>v.img).map(v=>v.id);adNext()}
+function addEv(){const t=$('et').value.trim();if(!t)return;const id=Date.now(),had=!!evImg;S.events.push({id,title:t,date:$('ed').value.trim(),note:'',minc:+$('em').value||0,img:evImg});evImg=null;save();render();if(had){adQ=[id];adNext()}else toast('اتضافت بدون صورة، مش هيظهر لها إعلان')}
+{const _g=go;go=function(v){const w=view;_g(v);if(v==='home'&&w!=='home')showAds()}}
+const svcOf=b=>b.status==='closed'?(b.svcR||0):(S.cfg.svc?12:0);
+function svcToggle(el){S.cfg.svc=el.checked;save();toast(el.checked?'تم تفعيل ضريبة الخدمة 12%':'تم إلغاء ضريبة الخدمة')}
+function closeB(id){const b=B(id);b.status='closed';b.closedAt=Date.now();b.svcR=S.cfg.svc?12:0;save();render()}
+function bill(b){const t=tot(b),m=minOf(b)*b.guests,d=Math.max(t,m),sr=svcOf(b),sv=Math.round(d*sr)/100,r=d+sv-b.paid,R="style='text-align:left'";
+ return `<table><tr><td>إجمالي الطلبات</td><td ${R}>${money(t)}</td></tr>${m?`<tr><td>الحد الأدنى (${b.guests} × ${money(minOf(b))})</td><td ${R}>${money(m)}</td></tr>`:''}<tr><td><b>الحساب${m&&t<m?' (الحد الأدنى)':''}</b></td><td ${R}><b>${money(d)}</b></td></tr>${sr?`<tr><td>ضريبة الخدمة (${sr}%)</td><td ${R}>+ ${money(sv)}</td></tr>`:''}<tr><td>مقدم الحجز المدفوع</td><td ${R}>− ${money(b.paid)}</td></tr><tr><td><b>${r>=0?'المتبقي للدفع':'رصيد للعميل'}</b></td><td ${R}><b>${money(Math.abs(r))}</b></td></tr></table>`}
+function bill(b){const t=tot(b),m=minOf(b)*b.guests,sr=svcOf(b),sv=Math.round(t*sr)/100,g=t+sv,d=Math.max(g,m),r=d-b.paid,R="style='text-align:left'";
+ return `<table><tr><td>إجمالي الطلبات</td><td ${R}>${money(t)}</td></tr>${sr?`<tr><td>ضريبة الخدمة (${sr}%)</td><td ${R}>+ ${money(sv)}</td></tr><tr><td>الطلبات بعد الضريبة</td><td ${R}>${money(g)}</td></tr>`:''}${m?`<tr><td>الحد الأدنى (${b.guests} × ${money(minOf(b))}) شامل الضريبة</td><td ${R}>${money(m)}</td></tr>`:''}<tr><td><b>الحساب${m&&g<m?' (الحد الأدنى)':''}</b></td><td ${R}><b>${money(d)}</b></td></tr><tr><td>مقدم الحجز المدفوع</td><td ${R}>− ${money(b.paid)}</td></tr><tr><td><b>${r>=0?'المتبقي للدفع':'رصيد للعميل'}</b></td><td ${R}><b>${money(Math.abs(r))}</b></td></tr></table>`}
+ST.walkreq='طلب ترابيزة';
+let cq='';
+RM.push([/accWalk\(|rejWalk\(/,'inv_walkin'],[/expCsv\(|expXlsx\(/,'cust_export']);
+const walks=()=>S.bookings.filter(b=>b.status==='walkreq');
+function addCust(n,p,src,ts){ts=ts||Date.now();if(!S.customers)S.customers=[];const c=S.customers.find(x=>x.phone===p);if(c){c.name=n;c.last=Math.max(c.last,ts);c.first=Math.min(c.first,ts);c.visits++;c.src=src}else S.customers.push({phone:p,name:n,first:ts,last:ts,visits:1,src})}
+if(!S.customers){S.customers=[];S.bookings.slice().sort((a,b)=>a.id-b.id).forEach(b=>addCust(b.name,b.phone,b.walkin?'بدون حجز':'حجز',b.id));save()}
+const billOf=b=>{const o=tot(b);return Math.max(o+Math.round(o*svcOf(b))/100,minOf(b)*b.guests)};
+function walkForm(){return `<div class='card'><h2>فتح ترابيزة بدون حجز</h2><p class='mu'>لو مش حاجز، اكتب بياناتك وهيظهر الطلب للموظف عشان يفتح لك ترابيزة.</p><label>الاسم (ثنائي على الأقل)</label><input id='wn' placeholder='مثال: أحمد محمد'><label>رقم الموبايل</label><input id='wp' type='tel' inputmode='numeric' placeholder='01xxxxxxxxx'><label>عدد الأفراد</label><input id='wg' type='number' min='1' value='1'><div class='err'>${msg}</div><button class='b' onclick='walkReq()'>إرسال طلب فتح ترابيزة</button></div>`}
+function vOrder2(){const my=(()=>{try{return+localStorage.getItem('cafe_my')}catch(x){return 0}})(),b=(cust&&S.bookings.find(x=>x.code===cust))||S.bookings.find(x=>x.id===my);
+ if(b&&b.status==='walkreq')return `<div class='card'><h2>طلب فتح ترابيزة</h2><p>تم إرسال طلبك ✅ في انتظار قبول الموظف ورقم الترابيزة، وبعدها هيتفتح المينيو هنا.</p><p class='mu'>${e(b.name)} · ${e(b.phone)}</p></div>`;
+ return _vo0()+((!b||b.status==='closed'||b.status==='cancelled')?walkForm():'')}
+function walkReq(){const n=$('wn').value.trim().replace(/\s+/g,' '),p=$('wp').value.replace(/\s/g,'');
+ if(n.split(' ').length<2){msg='اكتب الاسم ثنائي على الأقل';return render()}
+ if(!/^01\d{9}$/.test(p)){msg='رقم الموبايل لازم يكون 11 رقم ويبدأ بـ 01';return render()}
+ const id=Date.now();let code;do{code=Math.random().toString(36).slice(2,8).toUpperCase()}while(S.bookings.some(b=>b.code===code));
+ S.bookings.push({id,code,name:n,phone:p,guests:1,walkin:true,evId:null,evTitle:'بدون حجز',evDate:'',evMinc:0,proof:null,status:'walkreq',paid:0,table:'',items:[]});
+ addCust(n,p,'بدون حجز');try{localStorage.setItem('cafe_my',String(id))}catch(x){}msg='';save();render()}
+function accWalk(id){if(!can('inv_walkin'))return;const t=$('wt'+id).value.trim();if(!t){toast('اكتب رقم الترابيزة');return}const b=B(id);if(!b||b.status!=='walkreq')return;b.status='arrived';b.table=t;b.arrivedAt=Date.now();save();render()}
+function rejWalk(id){if(!can('inv_walkin'))return;const b=B(id);if(!b||b.status!=='walkreq')return;b.status='cancelled';save();render()}
+function nt(){let h='';
+ if(admin&&view==='admin'){
+  if(sp==='bk'&&(can('bk_confirm')||can('bk_cancel')))h=pend().map(b=>`<div class='ntr'><div>🔔 حجز جديد: <b>${e(b.name)}</b> · ${b.guests} أفراد · ${e(b.evTitle)}</div><button class='b' onclick='revPend()'>مراجعة</button></div>`).join('');
+  else if(sp==='inv'){
+   if(can('inv_walkin'))h+=walks().map(b=>`<div class='ntr'><div>🪑 طلب فتح ترابيزة: <b>${e(b.name)}</b> · ${e(b.phone)} · ${b.guests} أفراد</div><div style='display:flex;gap:6px;align-items:center;flex-wrap:wrap'><input id='wt${b.id}' placeholder='ترابيزة' style='width:84px;margin:0;color:#222'><input id='wm${b.id}' type='number' min='0' placeholder='حد أدنى للفرد (اختياري)' style='width:150px;margin:0;color:#222'><button class='b' onclick='accWalk(${b.id})'>قبول</button><button class='b' onclick='rejWalk(${b.id})'>رفض</button></div></div>`).join('');
+   if(can('inv_accept'))h+=reqs().map(b=>`<div class='ntr'><div>🔔 طلب من <b>${e(b.name)}</b>${b.table?' · ترابيزة '+e(b.table):''}: ${b.req.map(r=>e(r.n)+' × '+r.q).join('، ')}</div><button class='b' onclick='accReq(${b.id})'>قبول</button></div>`).join('')}}
+ let d=$('nt');
+ if(!h){if(d)d.remove();clearInterval(ntI);ntI=null;return}
+ if(!d){d=document.createElement('div');d.id='nt';document.body.appendChild(d)}
+ d.innerHTML=h;if(!ntI){beep();ntI=setInterval(beep,2000)}}
+const D8=ts=>new Date(ts).toLocaleDateString('en-CA');
+function custRows(){return [['الاسم','الموبايل','عدد الزيارات','أول زيارة','آخر زيارة','المصدر','إجمالي الإنفاق']].concat(S.customers.map(c=>[c.name,c.phone,c.visits,D8(c.first),D8(c.last),c.src,S.bookings.filter(b=>b.phone===c.phone&&b.status==='closed').reduce((s,b)=>s+billOf(b),0)]))}
+async function saveFile(bl,nm){try{const d=typeof claude!=='undefined'?await claude.use('downloads').catch(()=>null):null;if(d){await d.save({filename:nm,data:bl});toast('تم الحفظ ✅');return}}catch(x){}
+ const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=nm;document.body.appendChild(a);a.click();a.remove();toast('تم التنزيل ✅')}
+function expCsv(){const q=String.fromCharCode(34),csv='\ufeff'+custRows().map(r=>r.map(x=>q+String(x).split(q).join(q+q)+q).join(',')).join('\r\n');saveFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),'customers.csv')}
+async function expXlsx(){try{await loadJs(XLS);const ws=XLSX.utils.aoa_to_sheet(custRows()),wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'العملاء');const out=XLSX.write(wb,{type:'array',bookType:'xlsx'});saveFile(new Blob([out],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}),'customers.xlsx')}catch(x){toast('تعذر التصدير (محتاج إنترنت)')}}
+function pCust(){const q=cq.trim().toLowerCase();let L=S.customers.slice().sort((a,b)=>b.last-a.last);if(q)L=L.filter(c=>c.name.toLowerCase().includes(q)||c.phone.includes(q));
+ return `<div class='card'><h2>قاعدة بيانات العملاء (${S.customers.length})</h2><input id='cq' placeholder='بحث بالاسم أو الرقم (اكتب واضغط Enter)' value='${e(cq)}' onchange='cq=this.value;render()'><div style='display:flex;gap:8px;flex-wrap:wrap'><button class='b' onclick='expXlsx()'>تصدير Excel</button><button class='s' onclick='expCsv()'>تصدير CSV</button></div><p class='mu'>يتسجل كل عميل تلقائيًا من الحجوزات وطلبات فتح الترابيزات، والتكرار بنفس الموبايل بيتجمع في سجل واحد.</p><div style='overflow-x:auto'><table class='dt'><tr><th>الاسم</th><th>الموبايل</th><th>الزيارات</th><th>آخر زيارة</th><th>الإنفاق</th></tr>${L.slice(0,300).map(c=>`<tr><td>${e(c.name)}<div class='mu'>${e(c.src||'')}</div></td><td>${e(c.phone)}</td><td>${c.visits}</td><td>${D8(c.last)}</td><td>${money(S.bookings.filter(b=>b.phone===c.phone&&b.status==='closed').reduce((s,b)=>s+billOf(b),0))}</td></tr>`).join('')}</table></div></div>`}
+function walkReq(){const n=$('wn').value.trim().replace(/\s+/g,' '),p=$('wp').value.replace(/\s/g,''),g=Math.floor(+$('wg').value);
+ if(n.split(' ').length<2){msg='اكتب الاسم ثنائي على الأقل';return render()}
+ if(!/^01\d{9}$/.test(p)){msg='رقم الموبايل لازم يكون 11 رقم ويبدأ بـ 01';return render()}
+ if(!(g>=1&&g<=500)){msg='اكتب عدد الأفراد';return render()}
+ const id=Date.now();let code;do{code=Math.random().toString(36).slice(2,8).toUpperCase()}while(S.bookings.some(b=>b.code===code));
+ S.bookings.push({id,code,name:n,phone:p,guests:g,walkin:true,evId:null,evTitle:'بدون حجز',evDate:'',evMinc:0,proof:null,status:'walkreq',paid:0,table:'',items:[]});
+ addCust(n,p,'بدون حجز');try{localStorage.setItem('cafe_my',String(id))}catch(x){}msg='';save();render()}
+function accWalk(id){if(!can('inv_walkin'))return;const t=$('wt'+id).value.trim(),mv=$('wm'+id).value.trim();if(!t){toast('اكتب رقم الترابيزة');return}const b=B(id);if(!b||b.status!=='walkreq')return;b.status='arrived';b.table=t;b.evMinc=mv&&+mv>0?+mv:0;b.arrivedAt=Date.now();save();render()}
+let iq='',iqT=null;
+const imatch=b=>{const q=iq.trim().toLowerCase();return !q||String(b.code).toLowerCase().includes(q)||String(b.name).toLowerCase().includes(q)||String(b.table||'').toLowerCase().includes(q)};
+function iqIn(el){iq=el.value;clearTimeout(iqT);iqT=setTimeout(()=>{render();const i=$('iq');if(i){i.focus();i.setSelectionRange(i.value.length,i.value.length)}},350)}
+function iqClear(){iq='';render()}
+function pInv(){const op=S.bookings.filter(b=>b.status==='arrived').reverse(),cl=S.bookings.filter(b=>b.status==='closed'&&!b.settled).reverse(),f=iq.trim(),o2=op.filter(imatch),c2=cl.filter(imatch);
+ return `<div class='card noprint'><input id='iq' placeholder='بحث بكود الحجز أو اسم العميل أو رقم الترابيزة' value='${e(iq)}' oninput='iqIn(this)' style='margin:0'>${f?`<p class='mu' style='margin:8px 0 0'>نتيجة البحث عن «${e(f)}»: ${o2.length} حساب مفتوح · ${c2.length} فاتورة مقفولة <button class='s' onclick='iqClear()'>مسح</button></p>`:''}</div>`+setlCard(cl)+`<h2>الحسابات المفتوحة</h2>`+(o2.map(icard).join('')||`<p class='mu'>${f?'لا توجد نتائج':'لا توجد حسابات مفتوحة. بعد تسجيل الحضور يظهر الحجز هنا.'}</p>`)+`<h2>الفواتير المقفولة</h2><p class='mu noprint'>للطباعة: Export → PDF من قائمة الـ Artifact.</p>`+(c2.map(icard).join('')||`<p class='mu'>${f?'لا توجد نتائج':'لا توجد فواتير بعد'}</p>`)}
+
+/* ===== مزامنة مع السيرفر وقاعدة البيانات ===== */
+let TOKEN='',VER=(window.__BOOT&&window.__BOOT.ver)||0,syncT=null,syncBusy=false,syncAgain=false,pulling=false;
+const KEYS={events:'id',bookings:'id',users:'id',settlements:'id',customers:'phone'};
+function ensureArrays(){['events','bookings','users','settlements','customers','gallery'].forEach(k=>{if(!S[k])S[k]=[]});if(!S.menu)S.menu=DEF;if(!S.cfg)S.cfg={name:'اسم الكافيه'}}
+function snapOf(){const o={};for(const k in KEYS){o[k]={};(S[k]||[]).forEach(x=>{o[k][String(x[KEYS[k]])]=JSON.stringify(x)})}o.cfg=JSON.stringify(S.cfg);o.menu=JSON.stringify(S.menu);o.gallery=JSON.stringify(S.gallery||[]);return o}
+function queueSync(){if(!SNAP)return;clearTimeout(syncT);syncT=setTimeout(doSync,60)}
+async function doSync(){syncT=null;if(syncBusy){syncAgain=true;return}
+ const n=snapOf(),ch={};let any=false;
+ for(const k in KEYS){const up=[],del=[];(S[k]||[]).forEach(x=>{const id=String(x[KEYS[k]]);if(SNAP[k][id]!==n[k][id])up.push(x)});for(const id in SNAP[k])if(!(id in n[k]))del.push(id);if(up.length||del.length){ch[k]={up,del};any=true}}
+ for(const k of ['cfg','menu','gallery'])if(SNAP[k]!==n[k]){ch[k]=S[k]||[];any=true}
+ if(!any)return;syncBusy=true;SNAP=n;
+ try{const r=await fetch('/api/sync',{method:'POST',headers:{'Content-Type':'application/json','X-Token':TOKEN},body:JSON.stringify(ch)});const j=await r.json();
+  if(j.ok){const other=j.prev!==VER;VER=j.ver;if(other||j.rej||ch.bookings)await pull()}else toast('تعذر الحفظ على السيرفر')}
+ catch(x){toast('تعذر الاتصال بالسيرفر')}
+ syncBusy=false;if(syncAgain){syncAgain=false;queueSync()}}
+async function pull(force){if(pulling)return;pulling=true;try{const my=localStorage.getItem('cafe_my')||'';const r=await fetch('/api/state?my='+encodeURIComponent(my),{headers:{'X-Token':TOKEN},cache:'no-store'});const j=await r.json();
+ if(TOKEN&&!j.auth){TOKEN='';cu=null;admin=false;msg='انتهت الجلسة، سجّل الدخول تاني'}
+ VER=j.ver;S=j.state;ensureArrays();MENU=S.menu;SNAP=snapOf();nt();const a=document.activeElement;if(force||!a||!/INPUT|TEXTAREA|SELECT/.test(a.tagName))render()}catch(x){}pulling=false}
+async function poll(){if(syncBusy||syncT||pulling)return;try{const r=await fetch('/api/ver',{cache:'no-store'});const j=await r.json();if(j.ver!==VER)await pull()}catch(x){}}
+async function adminLogin(){const u=$('au').value.trim(),p=$('ap').value;try{const r=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:u,password:p})});const j=await r.json();
+ if(j.ok){TOKEN=j.token;cu=j.user;admin=true;msg='';sp='';await pull(true);return}msg=r.status===429?(j.error||'محاولات كتير'):'اسم المستخدم أو الباسورد غلط'}catch(x){msg='تعذر الاتصال بالسيرفر'}render()}
+function adminOut(){try{fetch('/api/logout',{method:'POST',headers:{'X-Token':TOKEN}})}catch(x){}TOKEN='';cu=null;admin=false;msg='';pull(true)}
+async function up(f){let b=f;const img=f.type.startsWith('image/');if(img){try{b=await shrink(f)}catch(x){return null}}
+ try{const r=await fetch('/api/upload',{method:'POST',headers:{'Content-Type':b.type||f.type||'application/octet-stream','X-Token':TOKEN},body:b});const j=await r.json();if(j.url)return j.url}catch(x){}
+ return img?await durl(b):null}
+ensureArrays();SNAP=snapOf();setInterval(poll,2500);
+{const _r=render;render=()=>{_r();nt();chrome()}}
+render();adNext();
+</script>
+</body>
+</html>
